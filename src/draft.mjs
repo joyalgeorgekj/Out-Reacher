@@ -54,7 +54,7 @@ const DRAFT_SCHEMA = {
     required: ["subject", "message"],
 };
 
-async function createDraft(lead, profile) {
+export async function createDraft(lead, profile) {
     const platform = lead.contact.platform;
     const rules = PLATFORM_RULES[platform];
 

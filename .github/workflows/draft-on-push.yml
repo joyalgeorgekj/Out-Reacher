@@ -19,7 +19,7 @@
                                 "name": "Generate platform-specific drafts",
                                 "env":
                                     {
-                                        "GEMINI_API_KEY": "${{ secrets.GEMINI_API_KEY }}",
+                                        "GEMINI_API_KEY": "${{ secrets.DRAFTER_GEMINI_API_KEY }}",
                                     },
                                 "run": "node src/draft.mjs",
                             },

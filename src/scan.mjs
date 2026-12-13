@@ -3,6 +3,7 @@ import path from 'node:path';
 import { loadLeads, saveLeads, mergeNewLeads } from './lib/store.mjs';
 import { fetchYC, fetchShowHN, fetchFundingRSS } from './lib/sources.mjs';
 import { generateJSON } from './lib/ai.mjs';
+import { openLeadIssue } from './lib/github.mjs'
 
 const FIT_THRESHOLD = 70;
 const BATCH_SIZE = 15;
@@ -99,6 +100,14 @@ async function runScan() {
   } else {
     console.log('GEMINI_API_KEY not set — skipping AI scoring.');
   }
+
+  if (process.env.GITHUB_TOKEN) {
+  for (const lead of merged) {
+    if (lead.status === 'needs_contact' && !lead.githubIssueNumber) {
+      lead.githubIssueNumber = await openLeadIssue(lead);
+    }
+  }
+}
 
   await saveLeads(merged);
 }

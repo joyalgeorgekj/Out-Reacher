@@ -18,7 +18,7 @@
                                 "name": "Scan, Score, and Check Follow-Ups",
                                 "env":
                                     {
-                                        "GEMINI_API_KEY": "${{ secrets.GEMINI_API_KEY }}",
+                                        "GEMINI_API_KEY": "${{ secrets.RANKER_GEMINI_API_KEY }}",
                                     },
                                 "run": "node src/scan.mjs && node src/followup.mjs",
                             },
