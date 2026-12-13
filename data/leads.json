@@ -995,7 +995,7 @@
     "summary": "Periodicium – an interactive periodic system with verifiable sources",
     "fitScore": 75,
     "fitReason": "An interactive web application with verifiable sources that fits well with React, Next.js, and modern front-end development.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1009,7 +1009,7 @@
       "discoveredAt": "2026-12-13T14:14:44.064Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-13T15:01:30.825Z"
     },
     "githubIssueNumber": 18
   },
