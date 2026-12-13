@@ -1,1 +1,1120 @@
-[]
+[
+  {
+    "id": "circuithub",
+    "company": "CircuitHub",
+    "website": "https://circuithub.com",
+    "source": "yc-hiring",
+    "summary": "[Winter 2012] On-Demand Electronics Manufacturing",
+    "fitScore": 45,
+    "fitReason": "CircuitHub deals with manufacturing hardware, which does not align with your preferred software-focused startup types.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.063Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rescale",
+    "company": "Rescale",
+    "website": "https://rescale.com",
+    "source": "yc-hiring",
+    "summary": "[Winter 2012] High Performance Computing Built for the Cloud",
+    "fitScore": 60,
+    "fitReason": "Rescale provides cloud high-performance computing, which uses a lot of backend tech but is less focused on typical JS/Next.js web apps.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "gusto",
+    "company": "Gusto",
+    "website": "https://gusto.com",
+    "source": "yc-hiring",
+    "summary": "[Winter 2012] Growing the small business economy with technology and heart",
+    "fitScore": 75,
+    "fitReason": "Gusto is a massive SaaS platform that heavily utilizes JavaScript and TypeScript across its web applications.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "amplitude",
+    "company": "Amplitude",
+    "website": "https://amplitude.com",
+    "source": "yc-hiring",
+    "summary": "[Winter 2012] Digital Analytics Platform",
+    "fitScore": 70,
+    "fitReason": "Amplitude is a prominent digital analytics platform with heavy frontend and backend JavaScript/TypeScript workloads.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "y-combinator",
+    "company": "Y Combinator",
+    "website": "https://www.ycombinator.com",
+    "source": "yc-hiring",
+    "summary": "[Unspecified] Make something people want.",
+    "fitScore": 65,
+    "fitReason": "Y Combinator builds internal tools and platforms, offering potential fits for JS/TS engineers, though it is not a traditional SaaS startup.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "apollo",
+    "company": "Apollo",
+    "website": "http://apollographql.com/",
+    "source": "yc-hiring",
+    "summary": "[Summer 2011] Apollo helps engineering teams accelerate delivery",
+    "fitScore": 95,
+    "fitReason": "Apollo GraphQL is an exact match for developer tools and heavily utilizes the modern JavaScript and TypeScript ecosystem.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "hackerrank",
+    "company": "HackerRank",
+    "website": "http://hackerrank.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2011] Change the world to value skills over pedigree",
+    "fitScore": 85,
+    "fitReason": "HackerRank is a developer-focused platform that frequently hires JavaScript and TypeScript engineers for its web app.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "onesignal",
+    "company": "OneSignal",
+    "website": "https://onesignal.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2011] Engage customers through personalized omni-channel messaging",
+    "fitScore": 80,
+    "fitReason": "OneSignal is a developer tooling SaaS company that relies heavily on Node.js and modern web technologies.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "streak",
+    "company": "Streak",
+    "website": "http://streak.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2011] Streak transforms Gmail into a powerful CRM",
+    "fitScore": 75,
+    "fitReason": "Streak builds a powerful Gmail extension and CRM web app, heavily leveraging JavaScript and frontend technologies.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "quartzy",
+    "company": "Quartzy",
+    "website": "https://www.quartzy.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2011] Marketplace for life science supplies.",
+    "fitScore": 50,
+    "fitReason": "Quartzy operates a supply marketplace for life sciences, diverging somewhat from your core preference for developer tools and modern SaaS.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sift",
+    "company": "Sift",
+    "website": "https://sift.com/",
+    "source": "yc-hiring",
+    "summary": "[Summer 2011] The Leader in Digital Trust & Safety",
+    "fitScore": 65,
+    "fitReason": "Sift focuses on digital trust and safety, utilizing robust data and web infrastructures that often require full-stack JS/TS skills.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "mixrank",
+    "company": "MixRank",
+    "website": "https://mixrank.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2011] Data products for sales, marketing, finance, recruiting, and more.",
+    "fitScore": 60,
+    "fitReason": "Mixrank provides data products for sales and marketing, relying on data processing and web interfaces.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "mino-games",
+    "company": "Mino Games",
+    "website": "http://minomonsters.com",
+    "source": "yc-hiring",
+    "summary": "[Winter 2011] Mobile games company",
+    "fitScore": 40,
+    "fitReason": "Mino Games specializes in mobile gaming, which does not align with your focus on web applications and developer tools.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "goat-group",
+    "company": "GOAT Group",
+    "website": "https://www.goatgroup.com/",
+    "source": "yc-hiring",
+    "summary": "[Winter 2011] Platform for the greatest products from the past, present and future.",
+    "fitScore": 55,
+    "fitReason": "GOAT Group is an e-commerce platform for sneakers and apparel, which is outside your preference for developer tools and B2B SaaS.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "stripe",
+    "company": "Stripe",
+    "website": "http://stripe.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2009] Economic infrastructure for the internet.",
+    "fitScore": 80,
+    "fitReason": "Stripe is the premier economic infrastructure SaaS, heavily utilizing TypeScript and JavaScript across its extensive web stack.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "renthop",
+    "company": "RentHop",
+    "website": "http://renthop.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2009] Apartment rental marketplace",
+    "fitScore": 30,
+    "fitReason": "RentHop is a mature, older marketplace that does not align with early-stage developer tools or modern SaaS focus.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "volantio",
+    "company": "Volantio",
+    "website": "http://www.volantio.com",
+    "source": "yc-hiring",
+    "summary": "[Winter 2009] Post-booking revenue and capacity optimization for airlines…",
+    "fitScore": 35,
+    "fitReason": "Volantio focuses on enterprise airline optimization rather than agile early-stage web apps or developer tooling.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "zentail",
+    "company": "Zentail",
+    "website": "https://zentail.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2012] We're making ecommerce simple connecting brands with sales channels",
+    "fitScore": 40,
+    "fitReason": "Zentail is an established e-commerce integration platform outside the early-stage startup preference.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "zapier",
+    "company": "Zapier",
+    "website": "http://zapier.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2012] The easiest way to automate your work.",
+    "fitScore": 50,
+    "fitReason": "Zapier is a massive automation giant, far past the early-stage small team dynamic targeted.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "instacart",
+    "company": "Instacart",
+    "website": "https://www.instacart.com",
+    "source": "yc-hiring",
+    "summary": "[Summer 2012] Marketplace for grocery delivery and pickup",
+    "fitScore": 45,
+    "fitReason": "Instacart is a publicly traded grocery marketplace, lacking the small team early-stage feel.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "binos",
+    "company": "Binos",
+    "website": "https://binos.enzom.dev",
+    "source": "hn-show",
+    "summary": "Binos – A SQL GUI for remote SQLite databases",
+    "fitScore": 90,
+    "fitReason": "Binos is a developer tool providing a SQLite GUI which matches the candidate's JS/TS and developer tool background.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "nousviz-an-open",
+    "company": "NousViz, an open",
+    "website": "https://nousviz.com/",
+    "source": "hn-show",
+    "summary": "NousViz, an open-source BI tool you can self-host",
+    "fitScore": 85,
+    "fitReason": "NousViz is an open-source self-hosted BI web app that likely requires strong TypeScript and frontend visualization skills.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pay",
+    "company": "Pay",
+    "website": "https://happy-wan4.com/",
+    "source": "hn-show",
+    "summary": "Pay-as-you-go browser studio for Wan 4.0 (45s video, native audio)",
+    "fitScore": 80,
+    "fitReason": "Pay is a browser studio web application where full-stack JavaScript and Next.js skills would be valuable.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kiponos-python-sdk-0-3-0",
+    "company": "Kiponos Python SDK 0.3.0",
+    "website": "https://pypi.org/project/kiponos/0.3.0/",
+    "source": "hn-show",
+    "summary": "Kiponos Python SDK 0.3.0 – real-time config with auto-reconnect",
+    "fitScore": 40,
+    "fitReason": "Kiponos focuses heavily on a Python SDK rather than JavaScript or web app development.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "i-built-a-fake-10m-bank-and-asked-ai-agents-to-rob-it",
+    "company": "I built a fake $10M bank and asked AI agents to rob it",
+    "website": "https://play.agentflit.com/",
+    "source": "hn-show",
+    "summary": "I built a fake $10M bank and asked AI agents to rob it",
+    "fitScore": 85,
+    "fitReason": "This experimental web app and game project aligns well with modern full-stack web and security tool development.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "free-internet-search-engine-built-from-scratch",
+    "company": "Free internet search engine built from scratch",
+    "website": "https://openportal.org/",
+    "source": "hn-show",
+    "summary": "Free internet search engine built from scratch",
+    "fitScore": 70,
+    "fitReason": "Building a custom search engine from scratch requires backend engineering, though it may lean heavily towards lower-level tech.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rhythmiq",
+    "company": "RhythmiQ",
+    "website": "https://play.google.com/store/apps/details?id=com.yugatrend.rhythmiq&hl=en_US",
+    "source": "hn-show",
+    "summary": "RhythmiQ – one-tap All Languages radio for Android,Android Auto",
+    "fitScore": 35,
+    "fitReason": "Rhythmiq is an Android mobile app, which does not fit the web app and TypeScript developer stack.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "various-fractran-code-golf-world-records",
+    "company": "Various FRACTRAN code golf world records",
+    "website": "https://siraben.github.io/fractran-records/",
+    "source": "hn-show",
+    "summary": "Various FRACTRAN code golf world records",
+    "fitScore": 10,
+    "fitReason": "This is a purely esoteric academic hobby project with no commercial startup context.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "play-simcity-in-your-own-neighborhood-real-osm-data",
+    "company": "Play SimCity in your own neighborhood (real OSM data)",
+    "website": "https://lusob.github.io/simanycity",
+    "source": "hn-show",
+    "summary": "Play SimCity in your own neighborhood (real OSM data)",
+    "fitScore": 75,
+    "fitReason": "A browser-based mapping and simulation game that utilizes modern frontend web technologies.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "matter-mail",
+    "company": "Matter Mail",
+    "website": "https://mattermail.app/",
+    "source": "hn-show",
+    "summary": "Matter Mail – Swipe your email like Tinder, focus on what Matters",
+    "fitScore": 88,
+    "fitReason": "Matter Mail is a modern consumer SaaS web app where React and Next.js expertise is directly applicable.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "wikimusic",
+    "company": "WikiMusic",
+    "website": "https://wikimusic.jointhefreeworld.org/",
+    "source": "hn-show",
+    "summary": "WikiMusic – a music encyclopaedia in Lisp (Guile Scheme)",
+    "fitScore": 10,
+    "fitReason": "The project is built in Lisp (Guile Scheme), which completely mismatches the developer's JavaScript and TypeScript stack.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "forkrail-open",
+    "company": "Forkrail, Open",
+    "website": "https://www.forkrail.com/",
+    "source": "hn-show",
+    "summary": "Forkrail, Open-source Vercel alternative for hosting websites",
+    "fitScore": 95,
+    "fitReason": "As an open-source Vercel alternative for web hosting, this developer tools startup directly aligns with Next.js, TypeScript, and Node.js expertise.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "measuring-when-agents-stop-unnecessarily",
+    "company": "Measuring when agents stop unnecessarily",
+    "website": "https://github.com/friendly-neighborhood-coding-man/scope-integrity-300",
+    "source": "hn-show",
+    "summary": "Measuring when agents stop unnecessarily",
+    "fitScore": 40,
+    "fitReason": "This is a specialized AI agent testing repository with limited immediate need for web application development.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "i-let-an-ai-agent-submit-site-to-startup-directories",
+    "company": "I let an AI agent submit site to startup directories",
+    "website": "https://atkachenko.com/tools/directories",
+    "source": "hn-show",
+    "summary": "I let an AI agent submit site to startup directories",
+    "fitScore": 60,
+    "fitReason": "A small-scale developer tool and directory app that fits the early-stage web apps profile, though scope may be limited.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "asciiverse-a-home-for-terminal-games-old-and-new",
+    "company": "Asciiverse, a home for terminal games old and new",
+    "website": "https://asciiverse.sh/",
+    "source": "hn-show",
+    "summary": "Asciiverse, a home for terminal games old and new",
+    "fitScore": 50,
+    "fitReason": "A niche terminal gaming platform that has interesting overlap with CLI development, but lacks standard web SaaS requirements.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "can-a-15yr-old-compete-against-vibecoding-giants",
+    "company": "Can a 15yr old compete against vibecoding giants",
+    "website": "https://www.lunaar.online/",
+    "source": "hn-show",
+    "summary": "Can a 15yr old compete against vibecoding giants",
+    "fitScore": 30,
+    "fitReason": "Appears to be a personal or experimental project rather than an established early-stage startup looking for a developer.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "dockhold",
+    "company": "Dockhold",
+    "website": "https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool",
+    "source": "hn-show",
+    "summary": "Dockhold – Tell your AI tool \"put this online\" and the app stays on",
+    "fitScore": 90,
+    "fitReason": "A deployment and developer-focused tool matching the developer's background in Node.js, CLI utilities, and infrastructure-adjacent web apps.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "animate-your-linkedin-profile-picture",
+    "company": "Animate your LinkedIn profile picture",
+    "website": "https://chromewebstore.google.com/detail/animated-avatar-for-linke/laidoffaabcipjcloapddebnleahecbf",
+    "source": "hn-show",
+    "summary": "Animate your LinkedIn profile picture",
+    "fitScore": 70,
+    "fitReason": "A Chrome extension and web utility that likely utilizes JavaScript/TypeScript, aligning with front-end web development skills.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "periodicium",
+    "company": "Periodicium",
+    "website": "https://periodicium.com/en/",
+    "source": "hn-show",
+    "summary": "Periodicium – an interactive periodic system with verifiable sources",
+    "fitScore": 75,
+    "fitReason": "An interactive web application with verifiable sources that fits well with React, Next.js, and modern front-end development.",
+    "status": "needs_contact",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "cybercenter-a-sci",
+    "company": "Cybercenter, a sci",
+    "website": "https://github.com/masterhej/cybercenter",
+    "source": "hn-show",
+    "summary": "Cybercenter, a sci-fi terminal dashboard with live data",
+    "fitScore": 65,
+    "fitReason": "A sci-fi terminal dashboard project on GitHub that demonstrates relevant JavaScript/TypeScript programming capabilities.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "indian-unicorn-tracker-funding-investors-revenue-and-more",
+    "company": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
+    "website": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/",
+    "source": "inc42-rss",
+    "summary": "Indian Unicorn Tracker: Funding, Investors, Revenue And More — India’s unicorn club has its first defence tech entrant. Noida-based Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation,&#8230;",
+    "fitScore": 15,
+    "fitReason": "This is a media/news tracking feature article on Inc42 rather than an early-stage tech startup hiring developers.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "from-navi-to-raphe-mphibr-indian-startups",
+    "company": "From Navi To Raphe mPhibr — Indian Startups",
+    "website": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
+    "source": "inc42-rss",
+    "summary": "From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week — Indian startup funding rebounded back sharply this week. Homegrown new-age tech ventures cumulatively raised $410.2 Mn between December 7 and&#8230;",
+    "fitScore": 15,
+    "fitReason": "A funding roundup report by Inc42 rather than an individual startup looking for engineering talent.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "spacex-inspired-heat-pump-startup",
+    "company": "SpaceX-inspired heat pump startup",
+    "website": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "techcrunch-rss",
+    "summary": "SpaceX-inspired heat pump startup raises $320M to cool data centers — Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "fitScore": 20,
+    "fitReason": "A heavy hardware and deep-tech manufacturing startup focusing on data center cooling, avoiding the developer's software SaaS preference.",
+    "status": "skipped",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  }
+]
