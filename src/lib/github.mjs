@@ -24,10 +24,15 @@ async function ghFetch(endpoint, method = 'GET', body = null) {
   return res.json();
 }
 
+export function idLabel(leadId) {
+  return leadId.slice(0, 50);
+}
+
 export async function openLeadIssue(lead) {
   const body = [
-    `@${OWNER_HANDLE} New curated lead ready for contact.`,
+    `@${OWNER_HANDLE} New curated lead ready.`,
     '',
+    `**ID:** \`${lead.id}\``,
     `**Company:** ${lead.company}`,
     `**Website:** ${lead.website || 'N/A'}`,
     `**Source:** ${lead.source}`,
@@ -35,7 +40,7 @@ export async function openLeadIssue(lead) {
     `**Summary:** ${lead.summary}`,
     '',
     '---',
-    '**Next step — reply with one of these:**',
+    '**Commands to progress this lead:**',
     '- `/contact email founder@site.com Founder Name`',
     '- `/contact instagram @handle Founder Name`',
     '- `/contact linkedin https://linkedin.com/in/... Founder Name`',
@@ -45,9 +50,16 @@ export async function openLeadIssue(lead) {
 
   const issue = await ghFetch('/issues', 'POST', {
     title: `[Lead ${lead.fitScore}] ${lead.company}`,
-    body
+    body,
+    labels: [idLabel(lead.id), lead.status]
   });
   return issue.number;
+}
+
+export async function setIssueLabels(issueNumber, lead) {
+  return ghFetch(`/issues/${issueNumber}/labels`, 'PUT', {
+    labels: [idLabel(lead.id), lead.status]
+  });
 }
 
 export async function commentOnIssue(issueNumber, text) {
