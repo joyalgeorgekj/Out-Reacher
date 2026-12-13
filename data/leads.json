@@ -75,7 +75,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 1
   },
   {
     "id": "amplitude",
@@ -101,7 +101,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 2
   },
   {
     "id": "y-combinator",
@@ -153,7 +153,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 3
   },
   {
     "id": "hackerrank",
@@ -179,7 +179,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 4
   },
   {
     "id": "onesignal",
@@ -205,7 +205,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 5
   },
   {
     "id": "streak",
@@ -231,7 +231,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 6
   },
   {
     "id": "quartzy",
@@ -387,7 +387,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 7
   },
   {
     "id": "renthop",
@@ -543,7 +543,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 8
   },
   {
     "id": "nousviz-an-open",
@@ -569,7 +569,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 9
   },
   {
     "id": "pay",
@@ -595,7 +595,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 10
   },
   {
     "id": "kiponos-python-sdk-0-3-0",
@@ -647,7 +647,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 11
   },
   {
     "id": "free-internet-search-engine-built-from-scratch",
@@ -673,7 +673,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 12
   },
   {
     "id": "rhythmiq",
@@ -751,7 +751,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 13
   },
   {
     "id": "matter-mail",
@@ -777,7 +777,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 14
   },
   {
     "id": "wikimusic",
@@ -829,7 +829,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 15
   },
   {
     "id": "measuring-when-agents-stop-unnecessarily",
@@ -959,7 +959,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 16
   },
   {
     "id": "animate-your-linkedin-profile-picture",
@@ -985,7 +985,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 17
   },
   {
     "id": "periodicium",
@@ -1011,7 +1011,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 18
   },
   {
     "id": "cybercenter-a-sci",
@@ -1111,6 +1111,162 @@
     },
     "dates": {
       "discoveredAt": "2026-12-13T14:14:44.064Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "voice-type",
+    "company": "Voice Type",
+    "website": "https://github.com/sapountzis/voicetype",
+    "source": "hn-show",
+    "summary": "Voice Type – Offline voice dictation for Linux",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:53:06.849Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "oxil",
+    "company": "OXIL",
+    "website": "https://github.com/zach0028/oxil",
+    "source": "hn-show",
+    "summary": "OXIL – Low-Level Rust and Custom Metal LLM Engine for Apple Silicon",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:53:06.849Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "nextvx",
+    "company": "NextVX",
+    "website": "https://nextvx.com/blog/how-we-built-a-modern-runtime-for-business-basic",
+    "source": "hn-show",
+    "summary": "NextVX – a Rust runtime for decades-old Business BASIC applications",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:53:06.849Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "carillon-a-35b-model-split-across-cpu",
+    "company": "Carillon, a 35B model split across CPU",
+    "website": "https://github.com/lucapersichini/carillon",
+    "source": "hn-show",
+    "summary": "Carillon, a 35B model split across CPU-only machines",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:53:06.849Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "emuly-a-free-android-emulator-that-runs-in-your-github-codespace",
+    "company": "Emuly, a free Android emulator that runs in your GitHub Codespace",
+    "website": "https://emuly.xyz",
+    "source": "hn-show",
+    "summary": "Emuly, a free Android emulator that runs in your GitHub Codespace",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:53:06.849Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "bylaw",
+    "company": "Bylaw",
+    "website": "https://bylaw.cloud/",
+    "source": "hn-show",
+    "summary": "Bylaw - A PowerShell DSL for Azure Policy",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T14:53:06.849Z",
       "initiatedAt": null,
       "followupSentAt": null,
       "closedAt": null
