@@ -43,24 +43,33 @@ export async function fetchYC(limit = 20) {
 }
 
 // 2. Hacker News Show HN (early-stage builders & indie startups)
-export async function fetchShowHN(limit = 20) {
-    const url = `https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=${limit}`;
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`HN API error: ${res.status}`);
-    const { hits = [] } = await res.json();
+const OSS_DOMAINS = /(github\.com|gitlab\.com|npmjs\.com|pypi\.org|crates\.io|huggingface\.co|youtube\.com|substack\.com|medium\.com)/i;
+const OSS_KEYWORDS = /\b(open[- ]?source|oss|self[- ]?hosted|cli|library|package|framework|plugin|extension|toy|weekend|hobby|my first|free forever)\b/i;
+const STARTUP_SIGNALS = /\b(yc|funded|seed|saas|b2b|platform|startup|customers|teams|enterprise|api|analytics|billing|crm|workflow)\b/i;
 
-    return hits
-        .filter((h) => h.title && h.url)
-        .map((h) => {
-            const cleanTitle = h.title.replace(/^Show HN:\s*/i, "").trim();
-            const company = cleanTitle.split(/[-–—:|]/)[0].trim();
-            return {
-                company,
-                website: h.url,
-                source: "hn-show",
-                summary: cleanTitle,
-            };
-        });
+export async function fetchShowHN(limit = 50) {
+  const url = `https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=${limit}`;
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HN API error: ${res.status}`);
+  const { hits = [] } = await res.json();
+
+  return hits
+    .filter((h) => {
+      if (!h.title || !h.url) return false;
+      if (OSS_DOMAINS.test(h.url)) return false;
+      if (OSS_KEYWORDS.test(h.title)) return false;
+      return STARTUP_SIGNALS.test(h.title);
+    })
+    .map((h) => {
+      const cleanTitle = h.title.replace(/^Show HN:\s*/i, '').trim();
+      const company = cleanTitle.split(/[-–—:|]/)[0].trim();
+      return {
+        company,
+        website: h.url,
+        source: 'hn-show',
+        summary: cleanTitle
+      };
+    });
 }
 
 // 3. Startup Funding RSS Feeds (Inc42 + TechCrunch)
