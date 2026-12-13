@@ -1,0 +1,21 @@
+{
+  "name": "Joyal George K J",
+  "role": "Full-Stack JavaScript & TypeScript Developer",
+  "stack": ["TypeScript", "JavaScript", "React", "Next.js", "Node.js", "Tailwind CSS", "MongoDB", "Redis"],
+  "portfolioUrl": "https://joyalgeorgekj.com",
+  "githubUrl": "https://github.com/joyalgeorgekj",
+  "proofOfWork": [
+    {
+      "name": "Labeled CLI",
+      "oneLiner": "Node.js CLI for tracking and cleanly removing Linux packages across DNF, APT, and Pacman."
+    },
+    {
+      "name": "LinkRouter",
+      "oneLiner": "Next.js App Router URL shortener with MongoDB Atlas and Upstash Redis edge rate-limiting."
+    }
+  ],
+  "targetCriteria": {
+    "prefer": ["early-stage tech startups", "SaaS", "developer tools", "web apps", "small teams"],
+    "avoid": ["non-tech agencies", "real estate", "traditional manufacturing", "enterprise staffing"]
+  }
+}

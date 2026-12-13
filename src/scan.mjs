@@ -1,0 +1,106 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { loadLeads, saveLeads, mergeNewLeads } from './lib/store.mjs';
+import { fetchYC, fetchShowHN, fetchFundingRSS } from './lib/sources.mjs';
+import { generateJSON } from './lib/ai.mjs';
+
+const FIT_THRESHOLD = 70;
+const BATCH_SIZE = 15;
+
+const SCORE_SCHEMA = {
+  type: 'ARRAY',
+  items: {
+    type: 'OBJECT',
+    properties: {
+      id: { type: 'STRING' },
+      fitScore: { type: 'INTEGER' },
+      fitReason: { type: 'STRING' }
+    },
+    required: ['id', 'fitScore', 'fitReason']
+  }
+};
+
+async function scoreUnscoredLeads(leads) {
+  const unscored = leads.filter((l) => l.status === 'curated' && l.fitScore === null);
+  if (unscored.length === 0) {
+    console.log('No unscored leads to evaluate.');
+    return { promoted: 0, skipped: 0 };
+  }
+
+  const profile = JSON.parse(await fs.readFile(path.resolve('data/profile.json'), 'utf8'));
+  let promoted = 0;
+  let skipped = 0;
+
+  for (let i = 0; i < unscored.length; i += BATCH_SIZE) {
+    const batch = unscored.slice(i, i + BATCH_SIZE);
+    const payload = batch.map(({ id, company, source, summary, website }) => ({
+      id,
+      company,
+      source,
+      summary,
+      website
+    }));
+
+    const results = await generateJSON({
+      systemInstruction:
+        'You are a technical recruiter evaluating early-stage startups for a freelance/full-time JavaScript & TypeScript developer. Score each startup 0-100 based on how likely they need a JS/TS/React/Next.js/Node.js developer right now. Keep fitReason to one concise sentence.',
+      prompt: `Developer Profile:\n${JSON.stringify(profile, null, 2)}\n\nStartups to score:\n${JSON.stringify(payload, null, 2)}`,
+      schema: SCORE_SCHEMA
+    });
+
+    const resultMap = new Map(results.map((r) => [r.id, r]));
+
+    for (const lead of batch) {
+      const scored = resultMap.get(lead.id);
+      if (!scored) continue;
+
+      lead.fitScore = scored.fitScore;
+      lead.fitReason = scored.fitReason;
+
+      if (scored.fitScore >= FIT_THRESHOLD) {
+        lead.status = 'needs_contact';
+        promoted++;
+      } else {
+        lead.status = 'skipped';
+        skipped++;
+      }
+    }
+  }
+
+  return { promoted, skipped };
+}
+
+async function runScan() {
+  const sources = [
+    { name: 'YC', fn: () => fetchYC(20) },
+    { name: 'ShowHN', fn: () => fetchShowHN(20) },
+    { name: 'FundingRSS', fn: () => fetchFundingRSS() }
+  ];
+
+  const results = await Promise.allSettled(sources.map((s) => s.fn()));
+  const incoming = [];
+
+  results.forEach((res, i) => {
+    if (res.status === 'fulfilled') {
+      console.log(`[${sources[i].name}] fetched ${res.value.length} raw entries`);
+      incoming.push(...res.value);
+    } else {
+      console.error(`[${sources[i].name}] failed:`, res.reason.message);
+    }
+  });
+
+  const existing = await loadLeads();
+  const { merged, addedCount } = mergeNewLeads(existing, incoming);
+  console.log(`Merged ${addedCount} new leads (Total: ${merged.length}).`);
+
+  if (process.env.GEMINI_API_KEY) {
+    const { promoted, skipped } = await scoreUnscoredLeads(merged);
+    console.log(`AI Scoring complete: ${promoted} ready for contact, ${skipped} skipped.`);
+  } else {
+    console.log('GEMINI_API_KEY not set — skipping AI scoring.');
+  }
+
+  await saveLeads(merged);
+}
+
+runScan();
