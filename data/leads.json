@@ -5198,5 +5198,135 @@
       "closedAt": null
     },
     "githubIssueNumber": null
+  },
+  {
+    "id": "animate-your-linkedin-profile-picture",
+    "company": "Animate your LinkedIn profile picture",
+    "website": "https://chromewebstore.google.com/detail/animated-avatar-for-linke/laidoffaabcipjcloapddebnleahecbf",
+    "source": "hn-show",
+    "summary": "Animate your LinkedIn profile picture",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T12:37:39.493Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "periodicium",
+    "company": "Periodicium",
+    "website": "https://periodicium.com/en/",
+    "source": "hn-show",
+    "summary": "Periodicium – an interactive periodic system with verifiable sources",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T12:37:39.493Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "cybercenter-a-sci",
+    "company": "Cybercenter, a sci",
+    "website": "https://github.com/masterhej/cybercenter",
+    "source": "hn-show",
+    "summary": "Cybercenter, a sci-fi terminal dashboard with live data",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T12:37:39.493Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "the-library",
+    "company": "The Library",
+    "website": "https://playground.fredrivett.com/library",
+    "source": "hn-show",
+    "summary": "The Library – a visual way to explore Wikipedia articles",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T12:37:39.493Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "i-turned-142-pages-of-ai-vendors-prompting-docs-into-per",
+    "company": "I turned 142 pages of AI vendors' prompting docs into per",
+    "website": "https://thepromptbuilder.ai/try",
+    "source": "hn-show",
+    "summary": "I turned 142 pages of AI vendors' prompting docs into per-model rules",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-13T12:37:39.493Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
   }
 ]
