@@ -42,31 +42,22 @@ export async function fetchYC(limit = 20) {
     }));
 }
 
-// 2. Hacker News Show HN (early-stage builders & indie startups)
-const OSS_DOMAINS = /(github\.com|gitlab\.com|npmjs\.com|pypi\.org|crates\.io|huggingface\.co|youtube\.com|substack\.com|medium\.com)/i;
-const OSS_KEYWORDS = /\b(open[- ]?source|oss|self[- ]?hosted|cli|library|package|framework|plugin|extension|toy|weekend|hobby|my first|free forever)\b/i;
-const STARTUP_SIGNALS = /\b(yc|funded|seed|saas|b2b|platform|startup|customers|teams|enterprise|api|analytics|billing|crm|workflow)\b/i;
-
-export async function fetchShowHN(limit = 50) {
-  const url = `https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=${limit}`;
+// 2. Hacker News Launch HN (exclusively YC-funded startups)
+export async function fetchLaunchHN(limit = 20) {
+  const url = `https://hn.algolia.com/api/v1/search_by_date?tags=story&query=%22Launch%20HN%22&hitsPerPage=${limit}`;
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HN API error: ${res.status}`);
   const { hits = [] } = await res.json();
 
   return hits
-    .filter((h) => {
-      if (!h.title || !h.url) return false;
-      if (OSS_DOMAINS.test(h.url)) return false;
-      if (OSS_KEYWORDS.test(h.title)) return false;
-      return STARTUP_SIGNALS.test(h.title);
-    })
+    .filter((h) => /^Launch HN:/i.test(h.title || ''))
     .map((h) => {
-      const cleanTitle = h.title.replace(/^Show HN:\s*/i, '').trim();
-      const company = cleanTitle.split(/[-–—:|]/)[0].trim();
+      const cleanTitle = h.title.replace(/^Launch HN:\s*/i, '').trim();
+      const company = cleanTitle.split(/\s*\(|\s*[-–—:|]/)[0].trim();
       return {
         company,
-        website: h.url,
-        source: 'hn-show',
+        website: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
+        source: 'hn-launch',
         summary: cleanTitle
       };
     });
