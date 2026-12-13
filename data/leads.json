@@ -943,7 +943,7 @@
     "summary": "Dockhold – Tell your AI tool \"put this online\" and the app stays on",
     "fitScore": 90,
     "fitReason": "A deployment and developer-focused tool matching the developer's background in Node.js, CLI utilities, and infrastructure-adjacent web apps.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -957,7 +957,7 @@
       "discoveredAt": "2026-12-13T14:14:44.064Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-13T18:56:44.565Z"
     },
     "githubIssueNumber": 16
   },
