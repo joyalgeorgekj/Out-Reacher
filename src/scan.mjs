@@ -3,7 +3,7 @@ import path from 'node:path';
 import { loadLeads, saveLeads, mergeNewLeads } from './lib/store.mjs';
 import { fetchYC, fetchShowHN, fetchFundingRSS } from './lib/sources.mjs';
 import { generateJSON } from './lib/ai.mjs';
-import { openLeadIssue } from './lib/github.mjs'
+import { openLeadIssue } from './lib/github.mjs';
 
 const FIT_THRESHOLD = 70;
 const BATCH_SIZE = 15;
@@ -71,6 +71,28 @@ async function scoreUnscoredLeads(leads) {
   return { promoted, skipped };
 }
 
+async function createIssuesForLeads(leads) {
+  if (!process.env.GITHUB_TOKEN || !process.env.GITHUB_REPOSITORY) {
+    console.log('GITHUB_TOKEN or GITHUB_REPOSITORY not set — skipping issue creation.');
+    return 0;
+  }
+
+  const ready = leads.filter((l) => l.status === 'needs_contact' && !l.githubIssueNumber);
+  let created = 0;
+
+  for (const lead of ready) {
+    try {
+      lead.githubIssueNumber = await openLeadIssue(lead);
+      created++;
+      console.log(`Opened issue #${lead.githubIssueNumber} for ${lead.company}`);
+    } catch (err) {
+      console.error(`Failed to open issue for ${lead.company}:`, err.message);
+    }
+  }
+
+  return created;
+}
+
 async function runScan() {
   const sources = [
     { name: 'YC', fn: () => fetchYC(20) },
@@ -101,13 +123,8 @@ async function runScan() {
     console.log('GEMINI_API_KEY not set — skipping AI scoring.');
   }
 
-  if (process.env.GITHUB_TOKEN) {
-  for (const lead of merged) {
-    if (lead.status === 'needs_contact' && !lead.githubIssueNumber) {
-      lead.githubIssueNumber = await openLeadIssue(lead);
-    }
-  }
-}
+  const issuesCreated = await createIssuesForLeads(merged);
+  console.log(`Issues created: ${issuesCreated}`);
 
   await saveLeads(merged);
 }
