@@ -3,7 +3,7 @@ import path from "node:path";
 import { loadLeads, saveLeads, mergeNewLeads } from "./lib/store.mjs";
 import {
     fetchYC,
-    fetchLaunchHN
+    fetchLaunchHN,
     fetchFundingRSS,
     fetchSecFormD,
     fetchUkCompaniesHouse,
@@ -118,7 +118,7 @@ async function createIssuesForLeads(leads) {
 async function runScan() {
     const sources = [
         { name: "YC", fn: () => fetchYC(100) },
-        { name: "ShowHN", fn: () => fetchShowHN(100) },
+        { name: "ShowHN", fn: () => fetchLaunchHN(100) },
         { name: "FundingRSS", fn: () => fetchFundingRSS() },
         { name: "SEC-FormD", fn: () => fetchSecFormD(7, 100) },
         { name: "UK-CH", fn: () => fetchUkCompaniesHouse(7, 100) },
