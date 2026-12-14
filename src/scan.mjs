@@ -3,7 +3,6 @@ import path from "node:path";
 import { loadLeads, saveLeads, mergeNewLeads } from "./lib/store.mjs";
 import {
     fetchYC,
-    fetchShowHN,
     fetchFundingRSS,
     fetchSecFormD,
     fetchUkCompaniesHouse,
