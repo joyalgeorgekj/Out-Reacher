@@ -20,7 +20,7 @@
                                 "name": "Scan, Score, Open Issues, and Check Follow-Ups",
                                 "env":
                                     {
-                                        "GEMINI_API_KEY": "${{ secrets.RATER_GEMINI_API_KEY }}",
+                                        "GEMINI_API_KEY": "${{ secrets.RANKER_GEMINI_API_KEY }}",
                                         "GITHUB_TOKEN": "${{ secrets.GITHUB_TOKEN }}",
                                         "UK_CH_API_KEY": "${{ secrets.UK_CH_API_KEY }}",
                                         "DATA_GOV_IN_API_KEY": "${{ secrets.DATA_GOV_IN_API_KEY }}",
