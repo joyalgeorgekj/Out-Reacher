@@ -475,7 +475,7 @@
     "summary": "[Summer 2012] The easiest way to automate your work.",
     "fitScore": 85,
     "fitReason": "Automation platform that heavily scales web apps and utilizes extensive JavaScript/TypeScript tooling.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -489,7 +489,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T23:30:02.221Z"
     },
     "githubIssueNumber": 25
   },
