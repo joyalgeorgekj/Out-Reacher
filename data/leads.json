@@ -891,7 +891,7 @@
     "summary": "[Winter 2014] A developer-friendly and enterprise-grade search API.",
     "fitScore": 95,
     "fitReason": "Developer-friendly search API company that extensively leverages modern JavaScript and web ecosystems.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -905,7 +905,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T22:59:11.835Z"
     },
     "githubIssueNumber": 32
   },
