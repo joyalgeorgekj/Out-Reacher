@@ -1541,7 +1541,7 @@
     "summary": "[Summer 2015] Provides payment infrastructure for Southeast Asia",
     "fitScore": 80,
     "fitReason": "Payment infrastructure services require highly scalable backend systems often built with Node.js and TypeScript.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1555,7 +1555,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T22:22:24.564Z"
     },
     "githubIssueNumber": 41
   },
