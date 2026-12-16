@@ -1437,7 +1437,7 @@
     "summary": "[Summer 2015] Digital trade finance and B2B commerce company",
     "fitScore": 70,
     "fitReason": "Fintech trade platform utilizes full-stack web technologies suitable for a Node.js and TypeScript developer.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1451,7 +1451,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T22:30:12.893Z"
     },
     "githubIssueNumber": 39
   },
