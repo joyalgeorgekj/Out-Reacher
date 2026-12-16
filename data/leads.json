@@ -657,7 +657,7 @@
     "summary": "[Winter 2013] We're Robinhood for pre-IPO startups. Everyone can invest $100.",
     "fitScore": 70,
     "fitReason": "Startup investment platform offering modern web app features and financial technology tooling.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -671,7 +671,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T23:16:44.746Z"
     },
     "githubIssueNumber": 28
   },
