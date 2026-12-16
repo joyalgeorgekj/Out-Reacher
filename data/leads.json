@@ -1333,7 +1333,7 @@
     "summary": "[Summer 2015] AI-assisted electronics design",
     "fitScore": 80,
     "fitReason": "AI-assisted developer tools and electronics design platforms strongly match developer tool preferences.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1347,7 +1347,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T22:36:22.506Z"
     },
     "githubIssueNumber": 37
   },
