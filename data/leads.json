@@ -761,7 +761,7 @@
     "summary": "[Summer 2013] Professional website design and publishing platform.",
     "fitScore": 90,
     "fitReason": "Website design and publishing platform that heavily relies on advanced JavaScript, React, and web apps.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -775,7 +775,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T23:06:10.922Z"
     },
     "githubIssueNumber": 30
   },
