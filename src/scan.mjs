@@ -14,6 +14,7 @@ import { openLeadIssue } from "./lib/github.mjs";
 
 const FIT_THRESHOLD = 70;
 const BATCH_SIZE = 15;
+const MAX_SCORE_PER_RUN = 60;
 
 const SCORE_SCHEMA = {
     type: "ARRAY",
@@ -29,9 +30,10 @@ const SCORE_SCHEMA = {
 };
 
 async function scoreUnscoredLeads(leads) {
-    const unscored = leads.filter(
-        (l) => l.status === "curated" && l.fitScore === null,
-    );
+    const unscored = leads
+    .filter((l) => l.status === 'curated' && l.fitScore === null)
+    .slice(0, MAX_SCORE_PER_RUN);
+
     if (unscored.length === 0) {
         console.log("No unscored leads to evaluate.");
         return { promoted: 0, skipped: 0 };
@@ -43,43 +45,50 @@ async function scoreUnscoredLeads(leads) {
     let promoted = 0;
     let skipped = 0;
 
-    for (let i = 0; i < unscored.length; i += BATCH_SIZE) {
-        const batch = unscored.slice(i, i + BATCH_SIZE);
-        const payload = batch.map(
-            ({ id, company, source, summary, website }) => ({
-                id,
-                company,
-                source,
-                summary,
-                website,
-            }),
-        );
+      for (let i = 0; i < unscored.length; i += BATCH_SIZE) {
+    const batch = unscored.slice(i, i + BATCH_SIZE);
+    const payload = batch.map(({ id, company, source, summary, website }) => ({
+      id,
+      company,
+      source,
+      summary,
+      website
+    }));
 
-        const results = await generateJSON({
-            systemInstruction:
-                "You are a technical recruiter evaluating early-stage startups for a freelance/full-time JavaScript & TypeScript developer. Score each startup 0-100 based on how likely they need a JS/TS/React/Next.js/Node.js developer right now. Keep fitReason to one concise sentence.",
-            prompt: `Developer Profile:\n${JSON.stringify(profile, null, 2)}\n\nStartups to score:\n${JSON.stringify(payload, null, 2)}`,
-            schema: SCORE_SCHEMA,
-        });
-
-        const resultMap = new Map(results.map((r) => [r.id, r]));
-
-        for (const lead of batch) {
-            const scored = resultMap.get(lead.id);
-            if (!scored) continue;
-
-            lead.fitScore = scored.fitScore;
-            lead.fitReason = scored.fitReason;
-
-            if (scored.fitScore >= FIT_THRESHOLD) {
-                lead.status = "needs_contact";
-                promoted++;
-            } else {
-                lead.status = "skipped";
-                skipped++;
-            }
-        }
+    let results;
+    try {
+      results = await generateJSON({
+        systemInstruction:
+          'You are a technical recruiter evaluating early-stage startups for a freelance/full-time JavaScript & TypeScript developer. Score each startup 0-100 based on how likely they need a JS/TS/React/Next.js/Node.js developer right now. Keep fitReason to one concise sentence.',
+        prompt: `Developer Profile:\n${JSON.stringify(profile, null, 2)}\n\nStartups to score:\n${JSON.stringify(payload, null, 2)}`,
+        schema: SCORE_SCHEMA
+      });
+    } catch (err) {
+      console.error(`Batch ${i / BATCH_SIZE + 1} failed, stopping scoring for this run:`, err.message);
+      break;
     }
+
+    const resultMap = new Map(results.map((r) => [r.id, r]));
+
+    for (const lead of batch) {
+      const scored = resultMap.get(lead.id);
+      if (!scored) continue;
+
+      lead.fitScore = scored.fitScore;
+      lead.fitReason = scored.fitReason;
+
+      if (scored.fitScore >= FIT_THRESHOLD) {
+        lead.status = 'needs_contact';
+        promoted++;
+      } else {
+        lead.status = 'skipped';
+        skipped++;
+      }
+    }
+
+    await new Promise((r) => setTimeout(r, 1500));
+  }
+
 
     return { promoted, skipped };
 }
