@@ -1151,7 +1151,7 @@
     "summary": "[Winter 2015] India's only full-stack financial solutions company for businesses.",
     "fitScore": 70,
     "fitReason": "Full-stack financial solutions company with heavy use of modern JavaScript and API development.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1165,7 +1165,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T22:57:36.462Z"
     },
     "githubIssueNumber": 33
   },
