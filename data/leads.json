@@ -579,7 +579,7 @@
     "summary": "[Winter 2013] The platform for building and operating time series applications.",
     "fitScore": 80,
     "fitReason": "Time-series developer platform that strongly values technical tooling and full-stack capabilities.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -593,7 +593,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T23:17:49.835Z"
     },
     "githubIssueNumber": 27
   },
