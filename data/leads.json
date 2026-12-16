@@ -371,7 +371,7 @@
     "summary": "[Summer 2009] Economic infrastructure for the internet.",
     "fitScore": 70,
     "fitReason": "Stripe is an industry giant rather than an early-stage startup, though they heavily use TypeScript and Node.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -385,7 +385,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-16T23:28:15.386Z"
     },
     "githubIssueNumber": 24
   },
