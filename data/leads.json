@@ -163,7 +163,7 @@
     "summary": "[Summer 2011] Change the world to value skills over pedigree",
     "fitScore": 75,
     "fitReason": "HackerRank builds developer assessment software which heavily relies on full-stack web technologies.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -177,7 +177,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-17T00:52:27.764Z"
     },
     "githubIssueNumber": 20
   },
