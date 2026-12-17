@@ -137,7 +137,7 @@
     "summary": "[Summer 2011] Apollo helps engineering teams accelerate delivery",
     "fitScore": 85,
     "fitReason": "Apollo GraphQL heavily builds developer tools and web ecosystems matching a TypeScript and Node.js developer profile.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -151,7 +151,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-17T00:50:45.000Z"
     },
     "githubIssueNumber": 19
   },
