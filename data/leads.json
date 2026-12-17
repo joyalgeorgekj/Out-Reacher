@@ -1565,9 +1565,9 @@
     "website": "https://go1.com",
     "source": "yc-hiring",
     "summary": "[Summer 2015] A learning platform that enables you to train your staff or customers.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "Go1 is a large learning platform SaaS that frequently scales its web apps using modern JavaScript and TypeScript stacks.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1583,7 +1583,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 42
   },
   {
     "id": "bitmovin",
@@ -1591,9 +1591,9 @@
     "website": "http://bitmovin.com",
     "source": "yc-hiring",
     "summary": "[Summer 2015] Powers OTT online video providers with video developer tools.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Bitmovin builds developer tools for video streaming, perfectly aligning with developer tools and TypeScript expertise.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1609,7 +1609,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 43
   },
   {
     "id": "instawork",
@@ -1617,9 +1617,9 @@
     "website": "http://instawork.com",
     "source": "yc-hiring",
     "summary": "[Summer 2015] A flexible work app that connects businesses with hourly workers.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "Instawork is a web and mobile marketplace app that heavily utilizes full-stack web technologies for its platform.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1635,7 +1635,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 44
   },
   {
     "id": "eight-sleep",
@@ -1643,9 +1643,9 @@
     "website": "http://eightsleep.com",
     "source": "yc-hiring",
     "summary": "[Summer 2015] The sleep fitness company.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 65,
+    "fitReason": "Eight Sleep combines IoT hardware with a web and mobile software ecosystem that relies on modern web developers.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1669,9 +1669,9 @@
     "website": "http://humaninterest.com",
     "source": "yc-hiring",
     "summary": "[Summer 2015] The 401(k) for small and medium-sized businesses.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Human Interest operates in the financial services and 401(k) space, which leans slightly away from developer-focused SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1695,9 +1695,9 @@
     "website": "https://lattice.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Modern people management platform.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Lattice is a well-established people management SaaS with robust frontend and backend web application requirements.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1713,7 +1713,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 45
   },
   {
     "id": "soundboks",
@@ -1721,9 +1721,9 @@
     "website": "http://soundboks.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] We're creating the loudest battery-driven speaker on the market",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 45,
+    "fitReason": "SOUNDBOKS focuses on hardware speakers, making it less aligned with core software and web application development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1747,9 +1747,9 @@
     "website": "https://www.deepgram.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Making voice AI conversations actually conversational",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 95,
+    "fitReason": "Deepgram provides cutting-edge developer tools and AI APIs where Node.js and TypeScript integration SDKs are crucial.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1765,7 +1765,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 46
   },
   {
     "id": "isono-health",
@@ -1773,9 +1773,9 @@
     "website": "http://www.isonohealth.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] AI-powered platform for Accessible and Personalized Breast Health…",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "iSono Health operates in healthcare and medical devices, which is outside the core preference for developer tools and SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1799,9 +1799,9 @@
     "website": "http://www.tovala.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] A smart-oven-paired subscription meal service.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 55,
+    "fitReason": "Tovala blends smart hardware appliances with a food subscription service, diverging from pure web-app SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1825,9 +1825,9 @@
     "website": "http://www.bymason.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Mason is the fastest way to take smart devices from idea to end user",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Mason builds smart device infrastructure and developer tooling, which fits well with a technical full-stack background.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1843,7 +1843,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 47
   },
   {
     "id": "pocketsuite",
@@ -1851,9 +1851,9 @@
     "website": "https://pocketsuite.io",
     "source": "yc-hiring",
     "summary": "[Winter 2016] All-In-One Business Operating System by PocketSuite",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "PocketSuite is a mobile-first business operating system web app that requires robust full-stack capabilities.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1869,7 +1869,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 48
   },
   {
     "id": "mailtime",
@@ -1877,9 +1877,9 @@
     "website": "http://mailtime.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Emails as quick and easy as text messaging.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 60,
+    "fitReason": "MailTime deals with communication and messaging utilities, aligning moderately with web application development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1903,9 +1903,9 @@
     "website": "https://castle.io",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Block bots & bad behavior",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Castle offers security and bot-detection developer APIs and dashboards, making TypeScript and Node.js skills highly relevant.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1921,7 +1921,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 49
   },
   {
     "id": "netomi",
@@ -1929,9 +1929,9 @@
     "website": "https://netomi.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Self-Driving Customer Care",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "Netomi delivers AI customer care automation SaaS platforms that rely heavily on modern frontend and backend web stacks.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1947,7 +1947,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 50
   },
   {
     "id": "function-of-beauty",
@@ -1955,9 +1955,9 @@
     "website": "http://www.functionofbeauty.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Customizable beauty for hair, skin, and body care products.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "E-commerce and consumer beauty focus does not align with developer tool or SaaS preferences.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -1981,9 +1981,9 @@
     "website": "https://podium.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Get more leads. Make more money.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 65,
+    "fitReason": "SaaS business scaling rapidly, but larger team size reduces early-stage startup appeal.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2007,9 +2007,9 @@
     "website": "https://www.apollo.io/",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Apollo is the foundation of your entire go-to-market strategy.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "Major B2B SaaS platform heavily utilizing full-stack JavaScript and TypeScript stacks.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2025,7 +2025,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 51
   },
   {
     "id": "thunkable",
@@ -2033,9 +2033,9 @@
     "website": "http://thunkable.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Thunkable is the no-code platform to build powerful native mobile apps",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "No-code platform and web tool fits well with a developer-focused full-stack background.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2051,7 +2051,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 52
   },
   {
     "id": "gecko-robotics",
@@ -2059,9 +2059,9 @@
     "website": "https://www.geckorobotics.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] AI + Robotics for the Built World",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 25,
+    "fitReason": "Heavy focus on hardware, robotics, and industrial built world rather than web apps.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2085,9 +2085,9 @@
     "website": "https://sendbird.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] The AI agent that doesn’t just support, it delights.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Developer infrastructure and messaging SDK company with strong demand for Node.js and TypeScript.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2103,7 +2103,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 53
   },
   {
     "id": "relativity-space",
@@ -2111,9 +2111,9 @@
     "website": "http://relativityspace.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Building humanity’s multiplanetary future.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Aerospace manufacturing and rocket building directly clashes with targeted software criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2137,9 +2137,9 @@
     "website": "http://www.astranis.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Advanced satellites for high orbits.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Satellite manufacturing and aerospace engineering does not match web development background.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2163,9 +2163,9 @@
     "website": "http://www.zenysis.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] Building powerful data analysis software for developing countries.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Data analysis software for developing countries, though less focused on modern frontend SaaS ecosystems.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2189,9 +2189,9 @@
     "website": "http://www.rappi.com",
     "source": "yc-hiring",
     "summary": "[Winter 2016] On-demand delivery and financial services for Latin America.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "Large-scale on-demand delivery app, but operates at a scale beyond early-stage startup preference.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2215,9 +2215,9 @@
     "website": "https://www.billiontoone.com",
     "source": "yc-hiring",
     "summary": "[Summer 2017] The genetic testing platform detecting and measuring disease.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "Biotech and genetic testing platform outside the desired web/SaaS/dev-tool domain.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2241,9 +2241,9 @@
     "website": "https://www.vetcove.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Powering the animal health supply chain.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 60,
+    "fitReason": "Supply chain SaaS for animal health, offering good general full-stack web application work.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2267,9 +2267,9 @@
     "website": "http://withjoy.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] The platform for all your life events.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "Consumer event platform with active web applications that likely leverage React and Node.js.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2285,7 +2285,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 54
   },
   {
     "id": "rose-rocket",
@@ -2293,9 +2293,9 @@
     "website": "http://roserocket.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Rose Rocket is ERP software for trucking companies.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "ERP software for the trucking industry, which conflicts with avoided traditional domains.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2319,9 +2319,9 @@
     "website": "https://www.instrumentl.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Instrumentl automates grant discovery and management for nonprofits.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "B2B SaaS grant management platform that matches web app and small team preferences.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2337,7 +2337,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 55
   },
   {
     "id": "nova-credit",
@@ -2345,9 +2345,9 @@
     "website": "http://www.novacredit.com/",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Bridging a world of consumer-permissioned credit data",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 45,
+    "fitReason": "Fintech platform dealing with consumer credit data, but older and larger than target early-stage SaaS preference.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2371,9 +2371,9 @@
     "website": "https://www.onechronos.com/",
     "source": "yc-hiring",
     "summary": "[Summer 2016] The Smart Market Powering The Future",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Smart market platform with complex enterprise trading requirements outside standard web app stacks.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2397,9 +2397,9 @@
     "website": "https://www.womenwhocode.com/",
     "source": "yc-hiring",
     "summary": "[Summer 2016] WWCode is a non profit that empowering diverse women to excel in tech.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "Non-profit organization focused on empowering women in tech rather than a fast-paced SaaS startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2423,9 +2423,9 @@
     "website": "http://multiplylabs.com/",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Robotic production capacity for the pharma manufacturing industry",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Robotic production for pharmaceutical manufacturing, violating the non-manufacturing avoidance criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2449,9 +2449,9 @@
     "website": "https://www.legalist.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Legal investment firm",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "Legal investment firm focusing on litigation finance rather than developer tools or web SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2475,9 +2475,9 @@
     "website": "http://www.hioperator.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Customer support as a service.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Customer support infrastructure company, but likely past the very early stage ideal for this profile.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2501,9 +2501,9 @@
     "website": "https://gogograndparent.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] A concierge service for seniors’ rides, meals, meds, home and more.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 35,
+    "fitReason": "Concierge and service platform for seniors, operating more like a traditional service than a developer-focused tool.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2527,9 +2527,9 @@
     "website": "http://www.meesho.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Democratizing internet commerce for everyone in India",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "E-commerce platform for internet commerce in India, but has scaled significantly beyond an early-stage startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2553,9 +2553,9 @@
     "website": "http://miso.kr",
     "source": "yc-hiring",
     "summary": "[Summer 2016] We make booking services as easy as buying products online.",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Booking service platform with web components, though less focused on developer tooling.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2579,9 +2579,9 @@
     "website": "http://athelas.com",
     "source": "yc-hiring",
     "summary": "[Summer 2016] Extensible, Integrated Technology that Simplifies Health Systems",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Health tech and medical device company requiring specialized domain knowledge outside general web development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2605,9 +2605,9 @@
     "website": "https://agentjam.com",
     "source": "hn-launch",
     "summary": "AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage YC agent platform startup building cutting-edge web connectivity tools that align well with full-stack JS/TS.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2623,7 +2623,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 56
   },
   {
     "id": "versine",
@@ -2631,9 +2631,9 @@
     "website": "https://news.ycombinator.com/item?id=50634426",
     "source": "hn-launch",
     "summary": "Versine (YC F26) – MCP to send and receive money",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Early-stage YC fintech infrastructure startup dealing with modern protocols where Node.js and TypeScript are heavily utilized.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2649,7 +2649,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 57
   },
   {
     "id": "onlook",
@@ -2657,9 +2657,9 @@
     "website": "https://github.com/onlook-dev/onlook/",
     "source": "hn-launch",
     "summary": "Onlook (YC W25) – An open-source developer tool for designers",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 95,
+    "fitReason": "Open-source developer tool for UI designers that is a direct match for React, TypeScript, and developer tool preferences.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2675,7 +2675,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 58
   },
   {
     "id": "maritime",
@@ -2683,9 +2683,9 @@
     "website": "https://news.ycombinator.com/item?id=50549188",
     "source": "hn-launch",
     "summary": "Maritime (YC F26) – A managed cloud for production AI agents",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage cloud infrastructure startup for AI agents requiring modern web and backend stack expertise.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2701,7 +2701,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 59
   },
   {
     "id": "starsling",
@@ -2709,9 +2709,9 @@
     "website": "https://news.ycombinator.com/item?id=50536468",
     "source": "hn-launch",
     "summary": "StarSling (YC P25) – Self-improving CI for agent-volume repos",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Developer tool and CI platform startup that directly matches the preferred focus on small teams and developer tools.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2727,7 +2727,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 60
   },
   {
     "id": "axonnic",
@@ -2735,9 +2735,9 @@
     "website": "https://news.ycombinator.com/item?id=50522776",
     "source": "hn-launch",
     "summary": "Axonnic (YC F26) – Sleeves that track fingers and estimate force",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "Deep hardware and sensor-tracking focus does not align with web full-stack JavaScript and Node.js development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2761,9 +2761,9 @@
     "website": "https://news.ycombinator.com/item?id=50455811",
     "source": "hn-launch",
     "summary": "Pomerado (YC F26) – Turn any website into an MCP for agents",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Building developer tooling and web-agent interfaces perfectly matches TypeScript, Next.js, and web app skills.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2779,7 +2779,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 61
   },
   {
     "id": "rivet",
@@ -2787,9 +2787,9 @@
     "website": "https://github.com/rivet-dev/rivet",
     "source": "hn-launch",
     "summary": "Rivet (YC W23) – Scale and Orchestrate Agents on S3",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Infrastructure and backend orchestration for agents leans away from typical web full-stack roles.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2813,9 +2813,9 @@
     "website": "https://news.ycombinator.com/item?id=50368804",
     "source": "hn-launch",
     "summary": "Kino AI (YC S23) – AI media manager and video editor",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "An AI media manager and video editor SaaS heavily relies on React, Next.js, and Node.js for modern web interfaces.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2831,7 +2831,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 62
   },
   {
     "id": "momentic",
@@ -2839,9 +2839,9 @@
     "website": "https://momentic.ai/",
     "source": "hn-launch",
     "summary": "Momentic (YC W24) – Agents that catch bugs by using your app",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 95,
+    "fitReason": "Testing and agent-driven bug catching tools for web applications closely match full-stack JS/TS expertise.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2857,7 +2857,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 63
   },
   {
     "id": "simantic",
@@ -2865,9 +2865,9 @@
     "website": "https://news.ycombinator.com/item?id=50291116",
     "source": "hn-launch",
     "summary": "Simantic (YC F26) – Firmware Simulation for AI Agents",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Firmware simulation is heavily systems-focused and lacks strong web app relevance.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2891,9 +2891,9 @@
     "website": "https://alterauth.com/",
     "source": "hn-launch",
     "summary": "Alter (YC S25) – Access control for multi-user agents",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "Access control and authentication tools for developers often require robust JavaScript and TypeScript backend integrations.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2909,7 +2909,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 64
   },
   {
     "id": "respan",
@@ -2917,9 +2917,9 @@
     "website": "https://news.ycombinator.com/item?id=50167583",
     "source": "hn-launch",
     "summary": "Respan (YC W24) – Open-source Rust AI gateway built around plugins",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 45,
+    "fitReason": "Built primarily in Rust, reducing direct fit for a JavaScript and TypeScript developer.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2943,9 +2943,9 @@
     "website": "https://news.ycombinator.com/item?id=50154029",
     "source": "hn-launch",
     "summary": "Laminar (YC S24) – RL-trained model that finds errors in agent traces",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 60,
+    "fitReason": "Trace analysis and LLM developer tooling involves dashboards and API gateways where Next.js and Node.js are useful.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2969,9 +2969,9 @@
     "website": "https://news.ycombinator.com/item?id=50073471",
     "source": "hn-launch",
     "summary": "Consus (YC F24) – LLM gateway for companies handling sensitive data",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 65,
+    "fitReason": "An LLM gateway handling sensitive data requires API integration work suitable for a Node.js developer.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2995,9 +2995,9 @@
     "website": "https://news.ycombinator.com/item?id=50059096",
     "source": "hn-launch",
     "summary": "Agent37 (YC F26) – Low-cost agent sandboxes for running agents",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "Low-cost agent sandboxes lean toward systems and infrastructure rather than frontend or full-stack web development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -3021,9 +3021,9 @@
     "website": "https://github.com/magnitudedev/magnitude",
     "source": "hn-launch",
     "summary": "Magnitude (YC S25) – Self-optimizing inference engine for agents",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Inference engines focus heavily on core performance and systems-level AI optimization rather than web app stacks.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -3047,9 +3047,9 @@
     "website": "https://www.vespper.com/blog/launching-vespper-docx-mcp",
     "source": "hn-launch",
     "summary": "Vespper (YC F24) – SOTA Docx MCP",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Document integration and MCP tools often leverage TypeScript and modern web tech for integrations.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -3065,7 +3065,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 65
   },
   {
     "id": "coverage-cat",
@@ -3073,9 +3073,9 @@
     "website": "https://www.coveragecat.com/",
     "source": "hn-launch",
     "summary": "Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "Insurance SaaS platforms require solid web frontends and backend APIs built with React, Next.js, and Node.js.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -3091,7 +3091,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 66
   },
   {
     "id": "skillsync",
@@ -3099,9 +3099,9 @@
     "website": "https://news.ycombinator.com/item?id=49743049",
     "source": "hn-launch",
     "summary": "Skillsync (YC W26) – AI chat sessions made portable across agents",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Portable AI chat sessions and developer-focused utilities map closely to TypeScript and Next.js development.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -3117,7 +3117,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 67
   },
   {
     "id": "mireye",
@@ -18375,6 +18375,552 @@
     },
     "dates": {
       "discoveredAt": "2026-12-16T22:19:25.342Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "d2c-jewellery-brand-jewelbox",
+    "company": "D2C Jewellery Brand Jewelbox",
+    "website": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
+    "source": "inc42-rss",
+    "summary": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network — D2C lab-grown diamond jewellery brand Jewelbox has raised $3.9 Mn (about ₹35 Cr ) in a Series A funding round&#8230;",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "gki-ii-industrial-reit-10-llc",
+    "company": "GKI II Industrial REIT 10, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002168610",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-16 (DE, DE, DE, DE, DE, DE, DE, DE, DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "le-saas-ltd",
+    "company": "LE SAAS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17632362",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-11 in London (SIC: 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kaylx-tech-ltd",
+    "company": "KAYLX TECH LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17632352",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-11 in Ilford (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rush-studio-ltd",
+    "company": "RUSH STUDIO LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17633125",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-12 in London (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "crm-easy-ltd",
+    "company": "CRM EASY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17633418",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-13 in Bedford (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "achii-services-ltd",
+    "company": "ACHII SERVICES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17633493",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-13 in Bolton (SIC: 62012, 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "arzh-production-ltd",
+    "company": "ARZH PRODUCTION LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17633564",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-13 in London (SIC: 58290, 59200, 62012, 90030).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "visique-ltd",
+    "company": "VISIQUE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17633984",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in London (SIC: 58290, 62012, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sysnex-global-technologies-ltd",
+    "company": "SYSNEX GLOBAL TECHNOLOGIES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17633969",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in London (SIC: 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "nexodium-ltd",
+    "company": "NEXODIUM LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634145",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "the-once-over-limited",
+    "company": "THE ONCE OVER LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634143",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in Bedford (SIC: 63120, 71200).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "roboheart-ltd",
+    "company": "ROBOHEART LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634282",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "windiesites-ltd",
+    "company": "WINDIESITES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634288",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in London (SIC: 58290, 62012, 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "it-professional-activities-bidco-1-limited",
+    "company": "IT PROFESSIONAL ACTIVITIES BIDCO 1 LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634297",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pvr-it-consulting-limited",
+    "company": "PVR IT CONSULTING LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634467",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in Pinner (SIC: 62012, 62020, 71200).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "the-data-protection-office-ltd",
+    "company": "THE DATA PROTECTION OFFICE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634466",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in Sheffield (SIC: 62020, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "bunait-software-ltd",
+    "company": "BUNAIT SOFTWARE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/SC911862",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in Blairgowrie (SIC: 58290, 62012, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "canopy-bms-ltd",
+    "company": "CANOPY BMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634646",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in London (SIC: 62020, 62090, 70229, 73110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "ai-enabled-systems-ltd",
+    "company": "AI ENABLED SYSTEMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17634643",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in Bromley (SIC: 31010, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "mockstar-scotland-ltd",
+    "company": "MOCKSTAR SCOTLAND LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/SC911890",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-14 in Glasgow (SIC: 62012, 85590).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-17T09:21:06.005Z",
       "initiatedAt": null,
       "followupSentAt": null,
       "closedAt": null
