@@ -2841,7 +2841,7 @@
     "summary": "Momentic (YC W24) – Agents that catch bugs by using your app",
     "fitScore": 95,
     "fitReason": "Testing and agent-driven bug catching tools for web applications closely match full-stack JS/TS expertise.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2855,7 +2855,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-18T05:40:22.058Z"
     },
     "githubIssueNumber": 63
   },
