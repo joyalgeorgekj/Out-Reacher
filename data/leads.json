@@ -3049,7 +3049,7 @@
     "summary": "Vespper (YC F24) – SOTA Docx MCP",
     "fitScore": 80,
     "fitReason": "Document integration and MCP tools often leverage TypeScript and modern web tech for integrations.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -3063,7 +3063,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-18T05:10:10.599Z"
     },
     "githubIssueNumber": 65
   },
