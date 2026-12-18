@@ -2815,14 +2815,14 @@
     "summary": "Kino AI (YC S23) – AI media manager and video editor",
     "fitScore": 85,
     "fitReason": "An AI media manager and video editor SaaS heavily relies on React, Next.js, and Node.js for modern web interfaces.",
-    "status": "needs_contact",
+    "status": "draft_ready",
     "contact": {
-      "founderName": null,
-      "platform": null,
-      "target": null
+      "founderName": "Alec Watts",
+      "platform": "email",
+      "target": "alecwatts1@gmail.com"
     },
     "messages": {
-      "initialDraft": null,
+      "initialDraft": "Subject: TypeScript/React dev for Kino\n\nHey Alec. Saw Kino is scaling the video editor. I build with React, TypeScript, and Node, and recently shipped LinkRouter (https://joyalgeorgekj.com). Let me know if you need another dev to help ship.",
       "followupDraft": null
     },
     "dates": {
