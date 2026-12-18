@@ -2763,7 +2763,7 @@
     "summary": "Pomerado (YC F26) – Turn any website into an MCP for agents",
     "fitScore": 90,
     "fitReason": "Building developer tooling and web-agent interfaces perfectly matches TypeScript, Next.js, and web app skills.",
-    "status": "needs_contact",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -2777,7 +2777,7 @@
       "discoveredAt": "2026-12-14T19:29:05.640Z",
       "initiatedAt": null,
       "followupSentAt": null,
-      "closedAt": null
+      "closedAt": "2026-12-18T05:43:50.405Z"
     },
     "githubIssueNumber": 61
   },
