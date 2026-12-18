@@ -2815,7 +2815,7 @@
     "summary": "Kino AI (YC S23) – AI media manager and video editor",
     "fitScore": 85,
     "fitReason": "An AI media manager and video editor SaaS heavily relies on React, Next.js, and Node.js for modern web interfaces.",
-    "status": "draft_ready",
+    "status": "initiated",
     "contact": {
       "founderName": "Alec Watts",
       "platform": "email",
@@ -2827,7 +2827,7 @@
     },
     "dates": {
       "discoveredAt": "2026-12-14T19:29:05.640Z",
-      "initiatedAt": null,
+      "initiatedAt": "2026-12-18T05:41:29.253Z",
       "followupSentAt": null,
       "closedAt": null
     },
