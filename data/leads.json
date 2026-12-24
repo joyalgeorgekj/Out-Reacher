@@ -10570,7 +10570,7 @@
       "target": "careers@kello.ai"
     },
     "messages": {
-      "initialDraft": "Subject: Next.js dev for Kello\n\nHey Kello team, saw you just came out of stealth with the recruitment platform. I build Next.js, Node.js, and MongoDB apps—most recently shipped a Next.js App Router URL shortener at https://joyalgeorgekj.com. If you need another engineer to help ship features, let me know.",
+      "initialDraft": "Subject: Frontend/Node dev for Kello\n\nHey Kello team. Saw you just launched the recruitment platform. I build React, Node, and TypeScript apps, including Senku.io (https://joyalgeorgekj.com). Let me know if you need an engineer to help ship features.",
       "followupDraft": null
     },
     "dates": {
