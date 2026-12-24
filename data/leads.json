@@ -10563,7 +10563,7 @@
     "summary": "Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform — Serial entrepreneurs Mona Gandhi and Subramanya Jingade’s new AI-powered recruitment platform Kello has emerged out of stealth mode. The startup&#8230;",
     "fitScore": 85,
     "fitReason": "Early-stage AI recruitment platform building modern web apps that likely use React and Node.js.",
-    "status": "draft_ready",
+    "status": "initiated",
     "contact": {
       "founderName": "Kello Hiring Team",
       "platform": "email",
@@ -10575,7 +10575,7 @@
     },
     "dates": {
       "discoveredAt": "2026-12-16T22:19:25.341Z",
-      "initiatedAt": null,
+      "initiatedAt": "2026-12-24T04:57:52.096Z",
       "followupSentAt": null,
       "closedAt": null
     },
