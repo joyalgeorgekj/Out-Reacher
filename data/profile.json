@@ -5,15 +5,27 @@
   "portfolioUrl": "https://joyalgeorgekj.com",
   "githubUrl": "https://github.com/joyalgeorgekj",
   "proofOfWork": [
-    {
-      "name": "Labeled CLI",
-      "oneLiner": "Node.js CLI for tracking and cleanly removing Linux packages across DNF, APT, and Pacman."
-    },
-    {
-      "name": "LinkRouter",
-      "oneLiner": "Next.js App Router URL shortener with MongoDB Atlas and Upstash Redis edge rate-limiting."
-    }
-  ],
+  {
+    "name": "Melodri",
+    "oneLiner": "AI-powered song recognition pipeline using Gemini audio reasoning, FFmpeg, Node.js, Docker, and n8n to identify songs from noisy video and audio clips."
+  },
+  {
+    "name": "Senku.io",
+    "oneLiner": "Open-source knowledge repository with a Next.js and TypeScript engine that parses, indexes, and presents structured Markdown-based survival and civilization knowledge."
+  },
+  {
+    "name": "Markdown Input Display",
+    "oneLiner": "React, Redux, and TypeScript npm package for rendering and managing structured Markdown input, reaching 1,000+ weekly active users."
+  },
+  {
+    "name": "PatchMyResume",
+    "oneLiner": "ATS-focused resume builder with AI-assisted keyword optimization, structured resume generation, automated testing, and CI/CD."
+  },
+  {
+    "name": "Labeled CLI",
+    "oneLiner": "Node.js CLI for tracking and cleanly removing Linux packages across DNF, APT, and Pacman."
+  }
+],
   "targetCriteria": {
     "prefer": ["early-stage tech startups", "SaaS", "developer tools", "web apps", "small teams"],
     "avoid": ["non-tech agencies", "real estate", "traditional manufacturing", "enterprise staffing"]
