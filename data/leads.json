@@ -10563,14 +10563,14 @@
     "summary": "Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform — Serial entrepreneurs Mona Gandhi and Subramanya Jingade’s new AI-powered recruitment platform Kello has emerged out of stealth mode. The startup&#8230;",
     "fitScore": 85,
     "fitReason": "Early-stage AI recruitment platform building modern web apps that likely use React and Node.js.",
-    "status": "needs_contact",
+    "status": "draft_ready",
     "contact": {
-      "founderName": null,
-      "platform": null,
-      "target": null
+      "founderName": "Kello Hiring Team",
+      "platform": "email",
+      "target": "careers@kello.ai"
     },
     "messages": {
-      "initialDraft": null,
+      "initialDraft": "Subject: Next.js dev for Kello\n\nHey Kello team, saw you just came out of stealth with the recruitment platform. I build Next.js, Node.js, and MongoDB apps—most recently shipped a Next.js App Router URL shortener at https://joyalgeorgekj.com. If you need another engineer to help ship features, let me know.",
       "followupDraft": null
     },
     "dates": {
