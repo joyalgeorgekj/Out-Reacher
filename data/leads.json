@@ -2815,7 +2815,7 @@
     "summary": "Kino AI (YC S23) – AI media manager and video editor",
     "fitScore": 85,
     "fitReason": "An AI media manager and video editor SaaS heavily relies on React, Next.js, and Node.js for modern web interfaces.",
-    "status": "initiated",
+    "status": "followup_due",
     "contact": {
       "founderName": "Alec Watts",
       "platform": "email",
@@ -2823,7 +2823,7 @@
     },
     "messages": {
       "initialDraft": "Subject: TypeScript/React dev for Kino\n\nHey Alec. Saw Kino is scaling the video editor. I build with React, TypeScript, and Node, and recently shipped LinkRouter (https://joyalgeorgekj.com). Let me know if you need another dev to help ship.",
-      "followupDraft": null
+      "followupDraft": "Hey Alec, just floating this to the top of your inbox. If you're not hiring devs right now, no worries at all."
     },
     "dates": {
       "discoveredAt": "2026-12-14T19:29:05.640Z",
@@ -14045,9 +14045,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633464",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-13 in Enfield (SIC: 62090, 63110, 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Focuses on hosting and web infrastructure rather than custom JavaScript web application development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14071,9 +14071,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633776",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 47910, 63120, 85590, 86900).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "Primarily operates in health and wellness education services rather than tech SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14097,9 +14097,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633777",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Mildenhall (SIC: 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Web portals and hosting focus without a clear product roadmap matching full-stack JS skills.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14123,9 +14123,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633810",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Bangor (SIC: 62020, 62090).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 35,
+    "fitReason": "IT consultancy and support services rather than product development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14149,9 +14149,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634054",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 58290, 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage software and business and domestic software development matches full-stack JS needs.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14167,7 +14167,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 211
   },
   {
     "id": "timetable-automation-limited",
@@ -14175,9 +14175,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634031",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Salford Quays (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Business software development focused on automation aligns well with web app and Node.js skills.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14193,7 +14193,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 212
   },
   {
     "id": "navigate-ethical-ai-ltd",
@@ -14201,9 +14201,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634035",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Bury St. Edmunds (SIC: 62020, 70229, 72200, 85590).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "Involves AI consulting and software development, fitting well with modern tech stacks.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14219,7 +14219,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 213
   },
   {
     "id": "homestry-ltd",
@@ -14227,9 +14227,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634174",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "Software development SIC code, but domain sounds potentially real-estate or proptech adjacent.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14253,9 +14253,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634438",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Barking (SIC: 58290, 62012, 62020, 63110).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Covers software publishing, web hosting, and IT consulting suitable for a full-stack developer.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14271,7 +14271,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 214
   },
   {
     "id": "nuraa-ltd",
@@ -14279,9 +14279,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634440",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Dartford (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "Early-stage software development company that likely needs frontend and backend web implementation.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14297,7 +14297,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 215
   },
   {
     "id": "deftmind-ltd",
@@ -14305,9 +14305,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634548",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Birmingham (SIC: 62012, 85590).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Combines software development with educational or training tech, matching modern web app development.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14323,7 +14323,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 216
   },
   {
     "id": "saltfinder-ltd",
@@ -14331,9 +14331,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634556",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Manchester (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "Software development startup likely building a niche web platform or search tool.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14349,7 +14349,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 217
   },
   {
     "id": "slipstream-systems-ltd",
@@ -14357,9 +14357,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634825",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012, 71122).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 60,
+    "fitReason": "Software development mixed with engineering consultancy.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14383,9 +14383,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634818",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012, 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Software and web portal development focused on mapping, fitting interactive React frontend work.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14401,7 +14401,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 218
   },
   {
     "id": "boostse-ltd",
@@ -14409,9 +14409,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634835",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 58290, 62020, 62090).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Software publishing and IT consulting pointing towards SEO or developer tooling web apps.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14427,7 +14427,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 219
   },
   {
     "id": "henriksen-software-ltd",
@@ -14435,9 +14435,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635210",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "Newly incorporated software development company fitting the general profile for custom web app and SaaS engineering needs.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14453,7 +14453,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 220
   },
   {
     "id": "sphinixx-ltd",
@@ -14461,9 +14461,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635282",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 58190, 58210, 62011, 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Covers software publishing, computer programming, and business and domestic software development, aligning well with full-stack JS/TS capabilities.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14479,7 +14479,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 221
   },
   {
     "id": "kesava-digital-ltd",
@@ -14487,9 +14487,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635290",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Basildon (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "Focused on business and domestic software development, suggesting potential custom web app development work.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14505,7 +14505,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 222
   },
   {
     "id": "futbol-kolektif-ltd",
@@ -14513,9 +14513,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635843",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Bury St. Edmunds (SIC: 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Primarily focused on web portals and internet publishing rather than core software development or SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14539,9 +14539,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17636437",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in Manchester (SIC: 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Operates in the real estate sector, which explicitly violates the developer's target avoidance criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14565,9 +14565,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17636802",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in Liverpool (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Focused on business software development, likely building an interactive web application or SaaS product where React and Node.js are ideal.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14583,7 +14583,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 223
   },
   {
     "id": "ikarotools-ltd",
@@ -14591,9 +14591,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17637034",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in London (SIC: 62012, 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Strong alignment with developer tools and business software consulting/development, matching the candidate's target preferences.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14609,7 +14609,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 224
   },
   {
     "id": "kaurtech-solutions-ltd",
@@ -14617,9 +14617,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17637178",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in Scunthorpe (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 60,
+    "fitReason": "IT consultancy and computer advisory services, which leans more towards general IT rather than product-focused software engineering.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14643,9 +14643,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17637428",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in Dewsbury (SIC: 62012, 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Involves software development and IT consultancy, giving it good potential for full-stack JavaScript and TypeScript contracting.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14661,7 +14661,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 225
   },
   {
     "id": "class-conductor-ltd",
@@ -14669,9 +14669,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17637452",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in London (SIC: 58290, 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Software publishing and business software development pointing toward an ed-tech SaaS platform needing web developers.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14687,7 +14687,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 226
   },
   {
     "id": "brookmoon-ltd",
@@ -14695,9 +14695,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17637744",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in London (SIC: 58210, 59112, 62012, 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 65,
+    "fitReason": "Covers a wide mix including software publishing and web portals, offering moderate potential for a full-stack engineer.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14721,9 +14721,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17637832",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in London (SIC: 47910, 62090, 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "A mix of mail order retail, IT support, and web portals, lacking a clear SaaS or developer tools focus.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14747,9 +14747,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17638179",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in Derby (SIC: 58290, 62012, 62020, 62090).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 82,
+    "fitReason": "Tracking software development and IT consultancy indicates a product-focused tech startup needing backend and frontend engineering.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14765,7 +14765,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 227
   },
   {
     "id": "dp27-limited",
@@ -14773,9 +14773,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17638169",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in Stretford (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "General IT consulting firm, which is less aligned with product-driven SaaS and developer tool creation.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14799,9 +14799,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17638331",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in London (SIC: 62012, 62090, 82200).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "Software development and call center activities, offering reasonable potential for web app building.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14817,7 +14817,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 228
   },
   {
     "id": "ruxbee-trades-ltd",
@@ -14825,9 +14825,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17638708",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in Crawley (SIC: 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "The SIC code 63120 suggests a web portal or directory service, but the company name implies a trading focus which is outside your preferred domain.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14851,9 +14851,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17625678",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in Fleet (SIC: 58290, 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "The SIC code 62012 (business and domestic software development) aligns perfectly with your full-stack TypeScript and SaaS development expertise.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14869,7 +14869,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 229
   },
   {
     "id": "sadeed-technologies-ltd",
@@ -14877,9 +14877,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17625901",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in London (SIC: 47910, 62012, 62090, 63110).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "The combination of software development (62012) and data processing (63110) suggests a strong need for Node.js and backend-heavy web application skills.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14895,7 +14895,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 230
   },
   {
     "id": "alvion-solutions-ltd",
@@ -14903,9 +14903,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17625915",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "As a dedicated software development entity (62012), this startup is highly likely to require a full-stack developer for product building.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14921,7 +14921,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 231
   },
   {
     "id": "bay-buddy-ltd",
@@ -14929,9 +14929,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17626125",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in Uxbridge (SIC: 58290, 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "The software development classification (62012) indicates a likely need for web app development, though the name suggests a potential consumer-facing niche.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14947,7 +14947,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 232
   },
   {
     "id": "omlitech-ltd",
@@ -14955,9 +14955,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17626305",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in London (SIC: 62012, 62020, 62090, 63110).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "With a broad range of tech-focused SIC codes including software development and data processing, this company is a prime candidate for a full-stack role.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14973,7 +14973,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 233
   },
   {
     "id": "delta-radian-limited",
@@ -14981,9 +14981,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17626421",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "The 62012 classification is a strong indicator of a software-first startup that would benefit from your React and Next.js experience.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -14999,7 +14999,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 234
   },
   {
     "id": "perdura-ltd",
@@ -15007,9 +15007,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17626770",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in Southport (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "This company is explicitly registered for software development, aligning well with your core stack and interest in early-stage tech startups.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15025,7 +15025,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 235
   },
   {
     "id": "nexora-transformation-limited",
@@ -15033,9 +15033,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17626974",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in Grays (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 60,
+    "fitReason": "The SIC code 62020 suggests IT consultancy, which may involve more project-based work rather than core product development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15059,9 +15059,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17627150",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in London (SIC: 62012, 62020, 63120, 70229).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "The diverse SIC codes suggest a conglomerate or holding structure, which may be less focused on pure software product development than your preference.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15085,9 +15085,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17627439",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-09 in Canterbury (SIC: 58110, 58190, 59111, 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "The inclusion of software development (62012) alongside publishing and film production suggests a creative tech startup that could use your web development skills.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15103,7 +15103,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 236
   },
   {
     "id": "tyro-technologies-limited",
@@ -15111,9 +15111,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17628989",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in Newport (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "A dedicated technology company focused on software development is a high-probability match for your full-stack profile.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15129,7 +15129,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 237
   },
   {
     "id": "we-are-the-patients-ltd",
@@ -15137,9 +15137,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17628987",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "The software development classification suggests a health-tech SaaS, which is a strong domain for your TypeScript and React expertise.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15155,7 +15155,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 238
   },
   {
     "id": "yehior-ltd",
@@ -15163,9 +15163,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17629002",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in Rickmansworth (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Registered under software development, this company is likely in the early stages of building a web-based product.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15181,7 +15181,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 239
   },
   {
     "id": "appsforges-studio-ltd",
@@ -15189,9 +15189,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17628983",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in Kington (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "The name and SIC code strongly imply a software studio environment, which is an ideal setting for your full-stack development capabilities.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15207,7 +15207,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 240
   },
   {
     "id": "skyward-fox-limited",
@@ -15215,9 +15215,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17629262",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage tech startup focused on software development with business activities fitting JavaScript/TypeScript full-stack needs.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15233,7 +15233,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 241
   },
   {
     "id": "dunfell-analytics-ltd",
@@ -15241,9 +15241,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17629458",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in London (SIC: 62020, 63110, 73200).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "Data analytics and software startup that likely needs web dashboard development using React and Node.js.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15259,7 +15259,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 242
   },
   {
     "id": "nearby-digital-marketing-limited",
@@ -15267,9 +15267,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17629634",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in Tamworth (SIC: 62012, 73110).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Digital marketing focus leans towards agency work, which conflicts with the developer's preference for product startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15293,9 +15293,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17629738",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in London (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Explicitly an agency entity, which falls outside the target criteria for product-focused tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15319,9 +15319,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17629724",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in Southampton (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Dedicated software startup with a strong match for early-stage web application and JavaScript/TypeScript engineering.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15337,7 +15337,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 243
   },
   {
     "id": "eureka-mc-studios-ltd",
@@ -15345,9 +15345,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17629944",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in London (SIC: 58210, 62011, 62012, 85590).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Involves software publishing and computer programming, indicating strong potential need for frontend and backend web developers.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15363,7 +15363,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 244
   },
   {
     "id": "live-works-ltd",
@@ -15371,9 +15371,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17629945",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in Crewe (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 82,
+    "fitReason": "Business-to-business software development startup well-suited for a full-stack JavaScript developer.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15389,7 +15389,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 245
   },
   {
     "id": "tribe-connections-ltd",
@@ -15397,9 +15397,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17630086",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in Doncaster (SIC: 62012, 63120, 94990).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "Web portals and software development activities align moderately with full-stack web capabilities.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15415,7 +15415,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 246
   },
   {
     "id": "vehicle-scout-ltd",
@@ -15423,9 +15423,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17630267",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-10 in London (SIC: 62012, 62090, 63110, 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 88,
+    "fitReason": "A product/web app startup focused on scouting vehicles matches the candidate's preference for building SaaS and web applications.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15441,7 +15441,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 247
   },
   {
     "id": "theitic-ltd",
@@ -15449,9 +15449,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17630378",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in London (SIC: 62012, 62090).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage tech and software consulting firm matching general full-stack engineering requirements.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15467,7 +15467,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 248
   },
   {
     "id": "cignisure-ltd-limited",
@@ -15475,9 +15475,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17630649",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in London (SIC: 62020, 70229).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "Consultancy and business support focus makes it less aligned with core software product development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15501,9 +15501,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17630789",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Milton Keynes (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 60,
+    "fitReason": "IT consultancy focus, though early-stage, lacks a clear product-focused software engineering roadmap.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15527,9 +15527,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17630763",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 95,
+    "fitReason": "An explicitly named software startup is an ideal fit for an early-stage JavaScript/TypeScript developer.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15545,7 +15545,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 249
   },
   {
     "id": "sebomai-studios-ltd",
@@ -15553,9 +15553,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17631201",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Amersham (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Software development studio likely building web applications that leverage React and Node.js.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15571,7 +15571,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 250
   },
   {
     "id": "pfast-technology-ltd",
@@ -15579,9 +15579,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17631350",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Petersfield (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage technology company aligning with custom software and web application development.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15597,7 +15597,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 251
   },
   {
     "id": "wonkydot-ltd",
@@ -38655,6 +38655,1644 @@
     },
     "dates": {
       "discoveredAt": "2026-12-24T09:54:16.586Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "zouk",
+    "company": "Zouk",
+    "website": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
+    "source": "inc42-rss",
+    "summary": "Zouk Raises ₹135 Cr To Expand Offline Presence — Vegan bags and lifestyle brand Zouk has raised ₹135 Cr ($14.5 Mn) in a Series C funding round led by&#8230;",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "precision-engineering-startup-five-lasercut",
+    "company": "Precision Engineering Startup Five Lasercut",
+    "website": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
+    "source": "inc42-rss",
+    "summary": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing — Five Lasercut, a machinery parts manufacturing startup, has raised ₹20 Cr ($2.2 Mn) in a funding round led by Negen&#8230;",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "refect-ltd",
+    "company": "REFECT LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17643730",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 58190, 63120, 85590).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "chycherry-limited",
+    "company": "CHYCHERRY LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17643849",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 58290, 62012, 62090, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "lp-software-ltd",
+    "company": "LP SOFTWARE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17643962",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in Taunton (SIC: 58290, 62012, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "byrak-ltd",
+    "company": "BYRAK LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644057",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 47910, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "infrys-security-technologies-ltd",
+    "company": "INFRYS SECURITY TECHNOLOGIES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644202",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in Huddersfield (SIC: 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "clearpoint-it-solutions-ltd",
+    "company": "CLEARPOINT IT SOLUTIONS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644197",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in Luton (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "wisescale-trading-ltd",
+    "company": "WISESCALE TRADING LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644309",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 47910, 62012, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "castr-limited",
+    "company": "CASTR LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644316",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 62020, 72190, 72200).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "msify-ltd",
+    "company": "MSIFY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644409",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 58210, 62011, 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "evalvora-ltd",
+    "company": "EVALVORA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644521",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "family-reporting-corporation-ltd",
+    "company": "FAMILY REPORTING CORPORATION LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644520",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "epic-media-ltd",
+    "company": "EPIC MEDIA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644666",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 58290, 62012, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "debit-hub-ltd",
+    "company": "DEBIT HUB LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17644659",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in London (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "nexoris-technologies-ltd",
+    "company": "NEXORIS TECHNOLOGIES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645076",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in Portsmouth (SIC: 62012, 62030, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "openayrweb-ltd",
+    "company": "OPENAYRWEB LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/SC912405",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-18 in Prestwick (SIC: 62012, 63110, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "appsnow-limited",
+    "company": "APPSNOW LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/NI746112",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-19 in Belfast (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "gb-systems-ltd",
+    "company": "GB SYSTEMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645249",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-19 in Manchester (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "roundmap-ltd",
+    "company": "ROUNDMAP LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645299",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-19 in Liverpool (SIC: 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rgb-streak-lab-studios-ltd",
+    "company": "RGB STREAK LAB STUDIOS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645748",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-20 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "thetaletent-ltd",
+    "company": "THETALETENT LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645751",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-20 in Waltham Abbey (SIC: 58110, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "brithaven-tech-ltd",
+    "company": "BRITHAVEN TECH LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645863",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-20 in Wolverhampton (SIC: 46510, 47410, 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "social-scouting-ltd",
+    "company": "SOCIAL SCOUTING LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646028",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Camberley (SIC: 62012, 63110, 63120, 93199).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rubymare-meridian-limited",
+    "company": "RUBYMARE MERIDIAN LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646042",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Crewe (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "oidot-limited",
+    "company": "OIDOT LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646188",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62012, 62020, 63110, 72190).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "farogate-consulting-ltd",
+    "company": "FAROGATE CONSULTING LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646184",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62020, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "hollo-trading-ltd",
+    "company": "HOLLO TRADING LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646321",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62012, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "taurust-ltd",
+    "company": "TAURUST LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646303",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Mildenhall (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "logix-contact-limited",
+    "company": "LOGIX CONTACT LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646350",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Wallington (SIC: 62012, 62020, 62090, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "couch-cx-1-ltd",
+    "company": "COUCH CX 1 LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646347",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62012, 62020, 62090, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "99chess-ltd",
+    "company": "99CHESS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646323",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 58290, 62012, 63120, 85590).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "safepay-global-technologies-limited",
+    "company": "SAFEPAY GLOBAL TECHNOLOGIES LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646487",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Chesterfield (SIC: 62012, 63110, 64999, 66190).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "abis-technology-limited",
+    "company": "ABIS TECHNOLOGY LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646520",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 58290, 62020, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "jd-ai-solutions-limited",
+    "company": "JD AI SOLUTIONS LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646631",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "opance-ltd",
+    "company": "OPANCE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646648",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Oxford (SIC: 58290, 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "ease-software-ltd",
+    "company": "EASE SOFTWARE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/SC912494",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Glasgow (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sp-business-consulting-limited",
+    "company": "SP BUSINESS CONSULTING LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647108",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "absolutely-app-ltd",
+    "company": "ABSOLUTELY APP LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647125",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Oldbury (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "peakrooms-ltd",
+    "company": "PEAKROOMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647297",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62012, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "synvel-ltd",
+    "company": "SYNVEL LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647294",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62020, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sliceview-medical-ltd",
+    "company": "SLICEVIEW MEDICAL LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647662",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Norwich (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "touchtap-consulting-ltd",
+    "company": "TOUCHTAP CONSULTING LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648090",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Camberley (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "closed-loop-enterprise-ltd",
+    "company": "CLOSED LOOP ENTERPRISE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648329",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Congleton (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "makeroom-systems-ltd",
+    "company": "MAKEROOM SYSTEMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648364",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Huddersfield (SIC: 62012, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "carabeau-ltd",
+    "company": "CARABEAU LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648484",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "navg-tech-solutions-ltd",
+    "company": "NAVG TECH SOLUTIONS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648495",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Manchester (SIC: 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "zirsoft-ltd",
+    "company": "ZIRSOFT LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648783",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "design-build-baltic-ltd",
+    "company": "DESIGN & BUILD BALTIC LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648794",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Upminster (SIC: 41202, 43390, 62012, 74100).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "oneness-global-ltd",
+    "company": "ONENESS GLOBAL LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648787",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 61100, 62020, 62030, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "nexa-flow-growth-ai-ltd",
+    "company": "NEXA FLOW GROWTH AI LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648795",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "blackraven-systems-ltd",
+    "company": "BLACKRAVEN SYSTEMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648886",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "nuvell-technology-ltd",
+    "company": "NUVELL TECHNOLOGY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648889",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Coventry (SIC: 47910, 62012, 62090, 82990).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "brelune-digital-ltd",
+    "company": "BRELUNE DIGITAL LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648901",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Coventry (SIC: 47910, 62012, 62090, 82990).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "bigif-ltd",
+    "company": "BIGIF LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648900",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Bedale (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "explore-with-kimbo-ltd",
+    "company": "EXPLORE WITH KIMBO LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648874",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Milton Keynes (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pivot-meddia-limited",
+    "company": "PIVOT MEDDIA LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648930",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Beckenham (SIC: 59112, 59132, 62020, 73110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "shadowgo-ltd",
+    "company": "SHADOWGO LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648929",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Manchester (SIC: 58290, 62012, 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "privaro-intelligence-limited",
+    "company": "PRIVARO INTELLIGENCE LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648908",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Kington (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sovereignai-md-ltd",
+    "company": "SOVEREIGNAI.MD LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649104",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "bevecta-ltd",
+    "company": "BEVECTA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649201",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62020, 63990, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "mindk-uki-limited",
+    "company": "MINDK UKI LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649198",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Swansea (SIC: 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "aevum-si-ltd",
+    "company": "AEVUM SI LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649410",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Tottenham (SIC: 62012, 62020, 62090, 72190).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-25T09:57:05.015Z",
       "initiatedAt": null,
       "followupSentAt": null,
       "closedAt": null
