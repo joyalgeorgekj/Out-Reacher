@@ -15605,9 +15605,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17631492",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in London (SIC: 58290, 62012, 70229, 85590).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Brand new software development startup likely building web apps that leverage JavaScript and TypeScript.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15623,7 +15623,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 252
   },
   {
     "id": "veroniq-ltd",
@@ -15631,9 +15631,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17631746",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Mildenhall (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "IT consultancy startup focusing on software development and technical advisory.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15649,7 +15649,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 253
   },
   {
     "id": "adytalis-ltd",
@@ -15657,9 +15657,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17631766",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Kentish Town (SIC: 58290, 62012, 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage tech startup with software publishing and computer programming SIC codes.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15675,7 +15675,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 254
   },
   {
     "id": "neuralbirch-ai-ltd",
@@ -15683,9 +15683,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17631753",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Mildenhall (SIC: 62012, 62020, 62090, 72190).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "AI and software development startup that can benefit from full-stack JavaScript and Node.js integrations.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15701,7 +15701,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 255
   },
   {
     "id": "kissdespatch-ltd",
@@ -15709,9 +15709,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17631837",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Sheffield (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Focused purely on business and domestic software development under UK SIC 62012.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15727,7 +15727,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 256
   },
   {
     "id": "alftrion-technologies-limited",
@@ -15735,9 +15735,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17632076",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage technology company ideal for a full-stack developer role in software design and coding.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15753,7 +15753,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 257
   },
   {
     "id": "aries-ignite-ltd",
@@ -15761,9 +15761,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17632333",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Stockport (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "IT consulting and computer consultancy activities fit general tech support and web architecture.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15779,7 +15779,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 258
   },
   {
     "id": "perfect-roofing-solutions-private-limited",
@@ -15787,9 +15787,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2010-11-22) in maharashtra — NA (CIN: U74999PN2010PTC137806).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Traditional manufacturing and construction-related business outside of target tech criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15813,9 +15813,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2010-11-25) in maharashtra — NA (CIN: U74999PN2010PTC137850).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Engineering firm with no alignment to web development or software engineering.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15839,9 +15839,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-08-26) in maharashtra — NA (CIN: U74999PN2011FTC140596).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Structural engineering enterprise unrelated to software products or tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15865,9 +15865,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-01-06) in maharashtra — NA (CIN: U74999PN2011PTC138212).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "Automation company, but likely hardware or industrial focused rather than web applications.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15891,9 +15891,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-03-01) in maharashtra — NA (CIN: U74999PN2011PTC138711).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Consultancy firm with minimal indication of software product engineering needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15917,9 +15917,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-03-01) in maharashtra — NA (CIN: U74999PN2011PTC138713).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Optimization systems could involve tech, but is an older, established corporate entity rather than a startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15943,9 +15943,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-04-11) in maharashtra — NA (CIN: U74999PN2011PTC139159).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "General corporate entity lacking clear focus on modern JavaScript web apps.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15969,9 +15969,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-04-19) in maharashtra — NA (CIN: U74999PN2011PTC139244).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Health and wellness company outside the tech startup and software preference.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -15995,9 +15995,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-04-29) in maharashtra — NA (CIN: U74999PN2011PTC139384).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "Energy tech company with no web footprint or explicit need for a JavaScript full-stack developer.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16021,9 +16021,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-06-15) in maharashtra — NA (CIN: U74999PN2011PTC139875).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "Healthcare diagnostics center outside the developer's target domain of SaaS and web apps.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16047,9 +16047,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-06-16) in maharashtra — NA (CIN: U74999PN2011PTC139891).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Legal and corporate consulting firm with no apparent software development or web application needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16073,9 +16073,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-08-29) in maharashtra — NA (CIN: U74999PN2011PTC140601).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Media company that might occasionally require web development, but lacks a clear digital SaaS product focus.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16099,9 +16099,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-09-06) in maharashtra — NA (CIN: U74999PN2011PTC140646).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Traditional manufacturing foundry directly violating the developer's criteria to avoid manufacturing.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16125,9 +16125,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-09-09) in maharashtra — NA (CIN: U74999PN2011PTC140705).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 25,
+    "fitReason": "General business registration with insufficient technical context to suggest an active React or Node.js stack.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16151,9 +16151,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-09-12) in maharashtra — NA (CIN: U74999PN2011PTC140742).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "Venture entity without a clear indication of an internal tech product needing full-stack JS/TS engineering.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16177,9 +16177,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-10-19) in maharashtra — NA (CIN: U74999PN2011PTC141126).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Media works company that could use web development help, but offers no proof of a modern JS product stack.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16203,9 +16203,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-10-31) in maharashtra — NA (CIN: U74999PN2011PTC141226).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "Consumer products company focused on physical goods rather than web applications or SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16229,9 +16229,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-11-11) in maharashtra — NA (CIN: U74999PN2011PTC141324).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "Consulting and R&D firm with no explicit software engineering or developer tool requirements.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16255,9 +16255,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-11-18) in maharashtra — NA (CIN: U74999PN2011PTC141372).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Scientific services organization unrelated to JavaScript/TypeScript web app development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16281,9 +16281,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-11-29) in maharashtra — NA (CIN: U74999PN2011PTC141502).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "HR training and development center, falling under enterprise staffing which the developer avoids.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16307,9 +16307,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-11-30) in maharashtra — NA (CIN: U74999PN2011PTC141517).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "Forex trading company with no clear digital SaaS or modern web engineering stack visible.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16333,9 +16333,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2011-11-24) in maharashtra — NA (CIN: U74999PN2011PTC174672).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "Medical and pharmaceutical business with no connection to modern web app development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16359,9 +16359,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-06-27) in maharashtra — NA (CIN: U74999PN2012FTC143842).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Foreign-owned enterprise with no public indicators of requiring a JavaScript or React developer.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16385,9 +16385,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-01-03) in maharashtra — NA (CIN: U74999PN2012PTC141837).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an engineering consulting firm unrelated to software development or tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16411,9 +16411,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-03-05) in maharashtra — NA (CIN: U74999PN2012PTC142462).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This company has no digital product focus and falls completely outside tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16437,9 +16437,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-04-18) in maharashtra — NA (CIN: U74999PN2012PTC143004).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a healthcare and research entity with no indication of digital product development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16463,9 +16463,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-04-25) in maharashtra — NA (CIN: U74999PN2012PTC143165).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a consultancy services firm rather than a software or web application startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16489,9 +16489,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-04-25) in maharashtra — NA (CIN: U74999PN2012PTC143166).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an automotive-related company with no need for JavaScript development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16515,9 +16515,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-05-22) in maharashtra — NA (CIN: U74999PN2012PTC143460).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an electrical contractor or supplier with no software engineering needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16541,9 +16541,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-06-29) in maharashtra — NA (CIN: U74999PN2012PTC143877).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a hospitality and guest house services business unrelated to web development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16567,9 +16567,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-07-10) in maharashtra — NA (CIN: U74999PN2012PTC143986).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a general consultancy service provider with no tech startup focus.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16593,9 +16593,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-08-14) in maharashtra — NA (CIN: U74999PN2012PTC144383).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a non-conventional energy provider completely outside the software sector.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16619,9 +16619,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-09-04) in maharashtra — NA (CIN: U74999PN2012PTC144614).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "This is a telecom infrastructure company that is unlikely to require web-focused JS/TS developers.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16645,9 +16645,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2012-09-18) in maharashtra — NA (CIN: U74999PN2012PTC144794).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "This company lacks a clear software product presence or developer job signals.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16671,9 +16671,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-06-04) in maharashtra — NA (CIN: U74999PN2013FTC147640).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 25,
+    "fitReason": "Although it has 'technology' in the name, there is no public web app or JS stack evidence.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16697,9 +16697,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-07-22) in maharashtra — NA (CIN: U74999PN2013FTC148206).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an automotive company unrelated to web applications or SaaS products.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16723,9 +16723,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-09-07) in maharashtra — NA (CIN: U74999PN2013FTC169088).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "This appears to be an IT captive center or enterprise IT provider rather than a modern web startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16749,9 +16749,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-08-16) in maharashtra — NA (CIN: U74999PN2013NPL148478).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a foundation or non-profit entity with no tech product alignment.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16775,9 +16775,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-05-17) in maharashtra — NA (CIN: U74999PN2013PTC147420).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Logistics company operating outside of software engineering and web development focus areas.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16801,9 +16801,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-05-29) in maharashtra — NA (CIN: U74999PN2013PTC147582).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 45,
+    "fitReason": "Technology company that could potentially use web development skills, but lacks specific stack context.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16827,9 +16827,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-06-13) in maharashtra — NA (CIN: U74999PN2013PTC147736).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "General business solutions provider with no apparent focus on modern JavaScript or web applications.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16853,9 +16853,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-06-26) in maharashtra — NA (CIN: U74999PN2013PTC147899).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Healthcare and eye care provider completely unrelated to software development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16879,9 +16879,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-06-27) in maharashtra — NA (CIN: U74999PN2013PTC147907).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "Retail business entity with no indication of digital product engineering needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16905,9 +16905,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-07-15) in maharashtra — NA (CIN: U74999PN2013PTC148100).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 25,
+    "fitReason": "Automation and security systems provider, though unlikely to leverage full-stack web tech.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16931,9 +16931,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-07-19) in maharashtra — NA (CIN: U74999PN2013PTC148193).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 35,
+    "fitReason": "Mobility solutions company that may build software apps, but details are absent.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16957,9 +16957,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-08-21) in maharashtra — NA (CIN: U74999PN2013PTC148549).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Medical clinic outside the scope of software engineering roles.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -16983,9 +16983,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-08-27) in maharashtra — NA (CIN: U74999PN2013PTC148608).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Interior decor business with no tech product requirements.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17009,9 +17009,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-09-10) in maharashtra — NA (CIN: U74999PN2013PTC148773).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "Skill development entity with minimal connection to advanced web development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17035,9 +17035,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-10-08) in maharashtra — NA (CIN: U74999PN2013PTC149061).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Hospital and research center irrelevant to full-stack developer profiles.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17061,9 +17061,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-10-14) in maharashtra — NA (CIN: U74999PN2013PTC149139).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Business information services that might require data handling or web tools, but fit is uncertain.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17087,9 +17087,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-11-08) in maharashtra — NA (CIN: U74999PN2013PTC149386).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "Professional associates firm without software product building initiatives.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17113,9 +17113,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-11-19) in maharashtra — NA (CIN: U74999PN2013PTC149466).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "KPO services provider focusing on back-office operations rather than modern JavaScript SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17139,9 +17139,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-12-30) in maharashtra — NA (CIN: U74999PN2013PTC149939).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Innovation-focused company, but lacks clear indicators of JavaScript, React, or Node.js development needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -40293,6 +40293,1462 @@
     },
     "dates": {
       "discoveredAt": "2026-12-25T09:57:05.015Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "why-bengaluru-draws-half-of-india-s-ai-startup-funding",
+    "company": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+    "website": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+    "source": "inc42-rss",
+    "summary": "Why Bengaluru Draws Half Of India’s AI Startup Funding — Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam&#8230;",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.255Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "from-traya-to-yu-foods-indian-startups",
+    "company": "From Traya To Yu Foods— Indian Startups",
+    "website": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+    "source": "inc42-rss",
+    "summary": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week — Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7&#8230;",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.255Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "arhz-consulting-ltd",
+    "company": "ARHZ CONSULTING LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649412",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Richmond (SIC: 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "delpharis-ltd",
+    "company": "DELPHARIS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649423",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Doncaster (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "your-pocket-accountant-ltd",
+    "company": "YOUR POCKET ACCOUNTANT LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649610",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Burnley (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "cloud-and-core-ltd",
+    "company": "CLOUD AND CORE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649703",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Purley (SIC: 62012, 62020, 62030, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "tdt-business-solutions-limited",
+    "company": "TDT BUSINESS SOLUTIONS LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649750",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Birmingham (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "onnin-limited",
+    "company": "ONNIN LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649907",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Cardiff (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rfpcore-ltd",
+    "company": "RFPCORE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649908",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "regence-ai-ltd",
+    "company": "REGENCE AI LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650003",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 62020, 63110, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "mab-ai-consultancy-ltd",
+    "company": "MAB AI CONSULTANCY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650006",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "headrocka-tech-ltd",
+    "company": "HEADROCKA TECH LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650059",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 96020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sanye-technology-ltd",
+    "company": "SANYE TECHNOLOGY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650137",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Bury St. Edmunds (SIC: 46900, 47910, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "awarisk-ltd",
+    "company": "AWARISK LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650204",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 63110, 63990, 74901).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "chemcapital-limited",
+    "company": "CHEMCAPITAL LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650322",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Cheadle (SIC: 46140, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "s7-darts-ltd",
+    "company": "S7 DARTS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650693",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Barnsley (SIC: 58290, 62012, 63120, 93199).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "obh-advisory-limited",
+    "company": "OBH ADVISORY LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645322",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-19 in York (SIC: 62020, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "atis-compliance-limited",
+    "company": "ATIS COMPLIANCE LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645380",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-19 in Manchester (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "eazy-systems-limited",
+    "company": "EAZY SYSTEMS LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645732",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-20 in Huddersfield (SIC: 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kaamdown-limited",
+    "company": "KAAMDOWN LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645804",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-20 in Hayes (SIC: 63120, 78109, 85600).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "komigrid-limited",
+    "company": "KOMIGRID LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17645940",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62012, 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "orateur-ltd",
+    "company": "ORATEUR LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646205",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Harrow (SIC: 62012, 85590).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "keelstone-systems-ltd",
+    "company": "KEELSTONE SYSTEMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646288",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Mildenhall (SIC: 62020, 70229, 74100, 85590).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pushpa-ventures-ltd",
+    "company": "PUSHPA VENTURES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646473",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Virginia Water (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "timothy-mcdonagh-limited",
+    "company": "TIMOTHY MCDONAGH LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646577",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in North Shields (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "fetchbuddy-ltd",
+    "company": "FETCHBUDDY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646575",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62012, 62090, 63120, 82990).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sceptre-solutions-uk-ltd",
+    "company": "SCEPTRE SOLUTIONS UK LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646566",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Nottingham (SIC: 43210, 43220, 62020, 71122).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pathau-ltd",
+    "company": "PATHAU LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/SC912464",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Greenock (SIC: 62012, 63110, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sinha-data-and-ai-consultancy-ltd",
+    "company": "SINHA DATA AND AI CONSULTANCY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646583",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Mildenhall (SIC: 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "heftly-limited",
+    "company": "HEFTLY LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646765",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Accrington (SIC: 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "welldaira-ltd",
+    "company": "WELLDAIRA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17646754",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Luton (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "vunrival-ltd",
+    "company": "VUNRIVAL LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647186",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 47910, 58290, 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "vervana-beauty-ltd",
+    "company": "VERVANA BEAUTY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647184",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62012, 62090, 73110, 74100).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "landing-platform-ltd",
+    "company": "LANDING PLATFORM LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647253",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Norwich (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "latent-matter-ltd",
+    "company": "LATENT MATTER LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647417",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 26120, 30300, 62012, 72190).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "brightora-ltd",
+    "company": "BRIGHTORA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647480",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Feltham (SIC: 58290, 59112, 62012, 85590).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rovi-group-ltd",
+    "company": "ROVI GROUP LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647467",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "haversham-advisory-limited",
+    "company": "HAVERSHAM ADVISORY LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647636",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62020, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "move-spoilt-ltd",
+    "company": "MOVE SPOILT LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647603",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "amko-limited",
+    "company": "AMKO LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17647980",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sinked-ai-ltd",
+    "company": "SINKED AI LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/NI746140",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Newtownards (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sbk-symphony-ltd",
+    "company": "SBK SYMPHONY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648187",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Cardiff (SIC: 62020, 96020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "apprim-limited",
+    "company": "APPRIM LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648348",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in London (SIC: 58290, 62011, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "taxmere-limited",
+    "company": "TAXMERE LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648439",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-21 in Manchester (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "greystern-ltd",
+    "company": "GREYSTERN LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648598",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "utendumai-uk-limited",
+    "company": "UTENDUMAI UK LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648600",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Hove (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "every-four-limited",
+    "company": "EVERY FOUR LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648727",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Dartford (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "atrium-booking-ltd",
+    "company": "ATRIUM BOOKING LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648841",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kayla-systems-ltd",
+    "company": "KAYLA SYSTEMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648850",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 62020, 62030, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "competitve-components-limited",
+    "company": "COMPETITVE COMPONENTS LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648967",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "utrybe-ltd",
+    "company": "UTRYBE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648982",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Birmingham (SIC: 62012, 71129, 85600).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "lupa-ltd",
+    "company": "LUPA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648963",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "bricon-services-ltd",
+    "company": "BRICON SERVICES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/SC912621",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Glasgow (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "lightstrand-ltd",
+    "company": "LIGHTSTRAND LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648987",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 58210, 58290, 62011, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "just4gyms-limited",
+    "company": "JUST4GYMS LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648983",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in King's Lynn (SIC: 58290, 62012, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "com-di-com-limited",
+    "company": "COM-DI.COM LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649134",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Stevenage (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-26T09:29:24.256Z",
       "initiatedAt": null,
       "followupSentAt": null,
       "closedAt": null
