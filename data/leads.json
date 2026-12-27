@@ -17165,9 +17165,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-12-30) in maharashtra — NA (CIN: U74999PN2013PTC149977).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a fire safety and traditional operations company with no relation to tech or software development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17191,9 +17191,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2013-11-26) in maharashtra — NA (CIN: U74999PN2013PTC158903).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a healthcare and medical care provider rather than a software startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17217,9 +17217,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-01-22) in maharashtra — NA (CIN: U74999PN2014FTC150313).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a professional services and consulting firm focusing on tax, audit, and legal services.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17243,9 +17243,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-09-01) in maharashtra — NA (CIN: U74999PN2014NPL152373).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a non-profit charitable foundation without software or web application operations.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17269,9 +17269,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-11-11) in maharashtra — NA (CIN: U74999PN2014NPL153076).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an educational trust for medical training and does not align with tech startup criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17295,9 +17295,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-11-18) in maharashtra — NA (CIN: U74999PN2014NPL153157).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an industrial association handling manufacturing and regional development rather than tech.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17321,9 +17321,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-01-08) in maharashtra — NA (CIN: U74999PN2014PTC150095).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an enterprise staffing and recruitment agency, which falls directly under the developer's avoid list.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17347,9 +17347,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-01-08) in maharashtra — NA (CIN: U74999PN2014PTC150108).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "The company name implies scientific or technical work, but lacks any concrete software or web app context.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17373,9 +17373,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-01-20) in maharashtra — NA (CIN: U74999PN2014PTC150241).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "While it deals with systems, there is no public indication of web development, JavaScript, or modern SaaS products.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17399,9 +17399,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-01-24) in maharashtra — NA (CIN: U74999PN2014PTC150341).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a healthcare and wellness company unrelated to software engineering or web apps.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17425,9 +17425,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-02-03) in maharashtra — NA (CIN: U74999PN2014PTC150430).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "This appears to be a media or production company with little to no demand for a full-stack JS/TS developer.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17451,9 +17451,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-02-03) in maharashtra — NA (CIN: U74999PN2014PTC150441).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "This is a generic trading or corporate entity with no visible digital product or software footprint.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17477,9 +17477,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-02-28) in maharashtra — NA (CIN: U74999PN2014PTC150809).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This operates in financial trusteeship and legal administration, entirely outside the software tech space.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17503,9 +17503,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-03-03) in maharashtra — NA (CIN: U74999PN2014PTC150838).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "This is a traditional consulting firm rather than a software or SaaS startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17529,9 +17529,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-03-12) in maharashtra — NA (CIN: U74999PN2014PTC150956).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This company manufactures and deals with glass and aluminum products, violating the target criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17555,9 +17555,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-03-19) in maharashtra — NA (CIN: U74999PN2014PTC151060).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Logistics and transport companies do not align with software development target criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17581,9 +17581,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-03-20) in maharashtra — NA (CIN: U74999PN2014PTC151087).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Education services usually have minimal custom software development needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17607,9 +17607,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-03-24) in maharashtra — NA (CIN: U74999PN2014PTC151126).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 35,
+    "fitReason": "Security solutions company, but lack of web presence or software context limits fit.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17633,9 +17633,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-04-01) in maharashtra — NA (CIN: U74999PN2014PTC151257).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Diagnostic and pathlab business with no relevance to JavaScript or full-stack development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17659,9 +17659,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-06-09) in maharashtra — NA (CIN: U74999PN2014PTC151416).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "IT solutions company, but lacks specific web application or SaaS product signals.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17685,9 +17685,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-06-23) in maharashtra — NA (CIN: U74999PN2014PTC151533).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Systems and solutions provider, though missing public context for modern JS/TS work.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17711,9 +17711,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-06-25) in maharashtra — NA (CIN: U74999PN2014PTC151588).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "General business services with no clear alignment to tech products or startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17737,9 +17737,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-06-27) in maharashtra — NA (CIN: U74999PN2014PTC151621).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Nutraceutical and health products company outside the scope of software engineering.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17763,9 +17763,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-07-08) in maharashtra — NA (CIN: U74999PN2014PTC151746).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 45,
+    "fitReason": "Solutions provider with a tech-leaning name, but lacks verifiable software product context.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17789,9 +17789,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-07-09) in maharashtra — NA (CIN: U74999PN2014PTC151772).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 25,
+    "fitReason": "Automation company likely focused on hardware or industrial automation rather than web apps.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17815,9 +17815,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-07-21) in maharashtra — NA (CIN: U74999PN2014PTC151888).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Healthcare diagnostics business with no software engineering roles.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17841,9 +17841,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-07-30) in maharashtra — NA (CIN: U74999PN2014PTC151989).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Automotive company which falls under traditional manufacturing and avoids target criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17867,9 +17867,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-08-04) in maharashtra — NA (CIN: U74999PN2014PTC152048).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "General enterprise with no indication of digital product or SaaS development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17893,9 +17893,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-09-02) in maharashtra — NA (CIN: U74999PN2014PTC152398).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "General consulting firm rather than a product-led tech startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17919,9 +17919,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-09-08) in maharashtra — NA (CIN: U74999PN2014PTC152450).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Innovation-focused company, but lacks public details on software or web technology stacks.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17945,9 +17945,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-09-10) in maharashtra — NA (CIN: U74999PN2014PTC152472).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Traditional manufacturing and automotive equipment company with no relation to tech or web development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17971,9 +17971,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-09-17) in maharashtra — NA (CIN: U74999PN2014PTC152571).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Electrosystems company focused on hardware/manufacturing rather than software development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -17997,9 +17997,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-10-08) in maharashtra — NA (CIN: U74999PN2014PTC152741).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Marine and shipping services company lacking any digital product or software engineering requirements.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18023,9 +18023,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-10-13) in maharashtra — NA (CIN: U74999PN2014PTC152779).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Industrial lubricants and toolings business with no software or web app requirements.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18049,9 +18049,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-10-30) in maharashtra — NA (CIN: U74999PN2014PTC152936).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Traditional services firm with no indicated digital product or JavaScript needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18075,9 +18075,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-11-03) in maharashtra — NA (CIN: U74999PN2014PTC152971).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Coatings and manufacturing company outside the software engineering domain.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18101,9 +18101,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-11-14) in maharashtra — NA (CIN: U74999PN2014PTC153106).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Generic consultancy services firm with no clear software product or SaaS focus.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18127,9 +18127,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2014-12-05) in maharashtra — NA (CIN: U74999PN2014PTC153346).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Hospitality and real estate/devcon company which directly violates target preferences.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18153,9 +18153,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-08-26) in maharashtra — NA (CIN: U74999PN2015FTC156310).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Electrical equipment manufacturing subsidiary with no software development openings.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18179,9 +18179,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-11-18) in maharashtra — NA (CIN: U74999PN2015FTC157258).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "Large enterprise corporate solutions firm rather than an early-stage SaaS startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18205,9 +18205,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-06-03) in maharashtra — NA (CIN: U74999PN2015FTC210930).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Heavy marine and industrial engineering firm with no web development needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18231,9 +18231,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-07-20) in maharashtra — NA (CIN: U74999PN2015NPL155844).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Non-profit foundation with no digital product or software engineering roles.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18257,9 +18257,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-07-29) in maharashtra — NA (CIN: U74999PN2015NPL155971).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "Gaming/association entity, but lacks concrete proof of active web app or tech startup operations.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18283,9 +18283,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-10-21) in maharashtra — NA (CIN: U74999PN2015NPL156971).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Entrepreneurship foundation focusing on general business rather than a tech product startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18309,9 +18309,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-11-23) in maharashtra — NA (CIN: U74999PN2015NPL157304).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Environmental non-profit organization with no software engineering requirement.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18335,9 +18335,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-12-17) in maharashtra — NA (CIN: U74999PN2015NPL157589).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Non-profit research organization lacking a direct tech startup product or fit for a full-stack JS developer.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18361,9 +18361,9 @@
     "website": null,
     "source": "india-mca",
     "summary": "MCA Registered (2015-09-11) in maharashtra — NA (CIN: U74999PN2015OPC156478).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "Older entertainment company with no clear web app or software product development focus.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18387,9 +18387,9 @@
     "website": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
     "source": "inc42-rss",
     "summary": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network — D2C lab-grown diamond jewellery brand Jewelbox has raised $3.9 Mn (about ₹35 Cr ) in a Series A funding round&#8230;",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 35,
+    "fitReason": "D2C retail brand scaling physical stores rather than core developer tool SaaS products.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18413,9 +18413,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002168610",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-16 (DE, DE, DE, DE, DE, DE, DE, DE, DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "Real estate investment trust, which is explicitly avoided by the developer criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18439,9 +18439,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17632362",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in London (SIC: 62012, 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Newly incorporated software and SaaS company in London that strongly aligns with early-stage web app development.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18457,7 +18457,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 259
   },
   {
     "id": "kaylx-tech-ltd",
@@ -18465,9 +18465,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17632352",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-11 in Ilford (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage tech company focused on business software and custom programming activities.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18483,7 +18483,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 260
   },
   {
     "id": "rush-studio-ltd",
@@ -18491,9 +18491,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633125",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-12 in London (SIC: 58290, 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Early-stage software publishing and computer programming startup that likely needs frontend and backend talent.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18509,7 +18509,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 261
   },
   {
     "id": "crm-easy-ltd",
@@ -18517,9 +18517,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633418",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-13 in Bedford (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 95,
+    "fitReason": "Early-stage CRM SaaS company that heavily relies on modern JavaScript, React, and Node.js web architectures.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18535,7 +18535,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 262
   },
   {
     "id": "achii-services-ltd",
@@ -18543,9 +18543,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633493",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-13 in Bolton (SIC: 62012, 62020, 62090).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 70,
+    "fitReason": "IT and software consultancy startup that may hire full-stack contractors for client web projects.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18561,7 +18561,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 263
   },
   {
     "id": "arzh-production-ltd",
@@ -18569,9 +18569,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633564",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-13 in London (SIC: 58290, 59200, 62012, 90030).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 60,
+    "fitReason": "Software publishing and media production startup with partial alignment to web application development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18595,9 +18595,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633984",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 58290, 62012, 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Early-stage web portals and software publishing startup that fits the profile of a modern web application.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18613,7 +18613,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 264
   },
   {
     "id": "sysnex-global-technologies-ltd",
@@ -18621,9 +18621,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17633969",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62020, 62090).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 65,
+    "fitReason": "Tech services and consulting startup with less focus on proprietary SaaS products.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18647,9 +18647,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634145",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Newly formed software development startup that likely needs early TypeScript and Node.js engineers.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18665,7 +18665,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 265
   },
   {
     "id": "the-once-over-limited",
@@ -18673,9 +18673,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634143",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Bedford (SIC: 63120, 71200).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 50,
+    "fitReason": "Web portals and technical testing startup with a less defined core software engineering stack.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18699,9 +18699,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634282",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Early-stage software development startup that may require web interfaces or backend pipelines.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -18717,7 +18717,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 266
   },
   {
     "id": "windiesites-ltd",
@@ -41749,6 +41749,136 @@
     },
     "dates": {
       "discoveredAt": "2026-12-26T09:29:24.256Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "emanica-access-ltd",
+    "company": "EMANICA ACCESS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649185",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 63110, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-27T09:52:45.596Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "aurin-limited",
+    "company": "AURIN LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649162",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Henley-On-Thames (SIC: 58290, 62012, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-27T09:52:45.596Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rvs-tech-group-ltd",
+    "company": "RVS TECH GROUP LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649238",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Gloucester (SIC: 62020, 68209).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-27T09:52:45.596Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "nlf-software-limited",
+    "company": "NLF SOFTWARE LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649383",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Ashford (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-27T09:52:45.596Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "model-t-ltd",
+    "company": "MODEL T LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649367",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 58290, 62012, 85510).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-27T09:52:45.596Z",
       "initiatedAt": null,
       "followupSentAt": null,
       "closedAt": null
