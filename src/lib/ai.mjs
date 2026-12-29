@@ -5,7 +5,7 @@ const MODEL_CHAIN = process.env.GEMINI_MODEL
 const RETRYABLE_STATUS = new Set([429, 500, 502, 503, 504]);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function generateJSON({ systemInstruction, prompt, schema }) {
+export async function generateJSON({ systemInstruction, prompt, schema, temperature = 0.2 }) {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
     throw new Error('Missing GEMINI_API_KEY environment variable.');
@@ -15,7 +15,7 @@ export async function generateJSON({ systemInstruction, prompt, schema }) {
     system_instruction: { parts: [{ text: systemInstruction }] },
     contents: [{ role: 'user', parts: [{ text: prompt }] }],
     generationConfig: {
-      temperature: 0.2,
+      temperature,
       responseMimeType: 'application/json',
       responseSchema: schema
     }
@@ -33,7 +33,8 @@ export async function generateJSON({ systemInstruction, prompt, schema }) {
           'Content-Type': 'application/json',
           'x-goog-api-key': apiKey
         },
-        body
+        body,
+        signal: AbortSignal.timeout(30000)
       });
 
       if (res.ok) {

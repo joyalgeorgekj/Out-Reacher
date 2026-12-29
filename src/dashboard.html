@@ -1,0 +1,216 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Out-Reacher</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--paper:#FFFEF0;--ink:#0A0A0A;--white:#FFF;--yellow:#FFE600;--cyan:#00C2CB;--pink:#FF3EA5;--b:3px solid var(--ink);--sh:5px 5px 0 var(--ink)}
+*{box-sizing:border-box}body{margin:0;font:500 16px/1.6 'Space Grotesk',Inter,system-ui,sans-serif;background:var(--paper);color:#333;display:flex;flex-direction:column;min-height:100vh}
+h1,h2{color:var(--ink);text-transform:uppercase;letter-spacing:-.03em;font-weight:700;margin:0}h1{font-size:28px;display:inline;margin-right:16px}h2{font-size:clamp(28px,4vw,44px);line-height:1}b{color:var(--ink)}
+header{background:var(--white);border-bottom:var(--b);padding:16px 24px}#status{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:12px 0 0}
+button,input,select,textarea,summary{font:inherit;font-size:16px;color:var(--ink);background:var(--white);border:var(--b);border-radius:4px;box-shadow:var(--sh);padding:8px 16px}
+button,summary{font-weight:700;cursor:pointer;margin:0 8px 8px 0;transition:transform .1s,box-shadow .1s}
+button:active,summary:active{transform:translate(5px,5px);box-shadow:none}button:disabled{opacity:.5;cursor:default}
+@media(hover:hover){button:not(:disabled):hover,summary:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}}
+button.primary,button[aria-pressed=true],.row.on{background:var(--yellow)}button.danger{background:var(--pink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}.wide{width:100%;margin:0 0 12px}
+#queue,#stages{display:flex;gap:12px;overflow-x:auto;padding:12px 4px}#stages{padding:16px 24px;border-bottom:var(--b)}
+#stages button{white-space:nowrap;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin:0}#stages b{display:block;font-size:28px}button[aria-pressed=true]:after{content:" ▼"}
+.ticket{flex:0 0 220px;background:var(--white);border:var(--b);border-radius:4px;box-shadow:var(--sh);padding:12px}.ticket:first-child{background:var(--cyan);color:var(--ink)}
+.ticket time{display:block;font-size:32px;font-weight:700;font-variant-numeric:tabular-nums}
+main{flex:1;display:grid;grid-template-columns:320px minmax(0,1fr);height:70vh;min-height:420px}nav,section{overflow:auto;padding:24px}nav{border-right:var(--b)}
+.row{display:block;width:calc(100% - 8px);text-align:left;margin:0 0 12px}.row.on:after{content:"→";float:right}.row small{display:block;font-weight:500}
+article{max-width:700px;margin:auto;overflow-wrap:anywhere}a{color:var(--ink);font-weight:700;margin-right:16px;text-decoration-thickness:3px;text-decoration-color:var(--cyan)}
+.letter{background:var(--white);border:var(--b);border-radius:4px;box-shadow:var(--sh);margin:24px 0}
+.letter small{display:block;background:var(--yellow);border-bottom:var(--b);padding:8px 16px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink)}.letter small:last-child{border:0;border-top:var(--b);background:var(--white)}
+.letter textarea{display:block;width:100%;border:0;box-shadow:none;border-radius:0;padding:16px;resize:vertical;line-height:1.6}
+.warn:not(:empty){background:var(--pink);color:var(--ink);border:var(--b);box-shadow:var(--sh);padding:8px 16px;font-weight:700}.warn:not(:empty):before{content:"⚠ "}
+.actions{position:sticky;bottom:0;background:var(--paper);border-top:var(--b);padding:16px 0 8px;display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px}summary{display:inline-block;list-style:none}summary:after{content:" ↓"}
+.menu{display:flex;flex-direction:column;padding:8px 4px;max-height:40vh;overflow:auto}
+input[type=checkbox]{width:20px;height:20px;box-shadow:none;accent-color:var(--yellow);vertical-align:middle}.back{display:none}
+@media(max-width:700px){header,#stages{padding-left:16px;padding-right:16px}nav,section{padding:16px}main{display:block;height:auto}nav{border:0}section,body.open nav{display:none}body.open section{display:block}.back{display:inline-block}button,summary{min-height:48px}}
+@media(prefers-reduced-motion:reduce){button,summary{transition:none}}
+
+button,summary,input,select,textarea{margin:0;line-height:24px;min-height:48px}.wide{margin:0}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:16px}h1{margin:0 auto 0 0;line-height:1}
+#status{width:100%;margin:0}#queue{width:100%;padding:0 8px 8px 0;gap:16px}#queue:empty{display:none}
+#stages{flex:none;gap:12px;padding-bottom:24px}#stages button{flex:none;padding:8px 16px;text-align:left}
+main{min-height:480px;height:auto}body{height:100vh}main>*{min-height:0;min-width:0}
+nav,section{padding:24px}nav{display:flex;flex-direction:column;gap:12px}nav>*{flex:none}
+#list{display:flex;flex-direction:column;gap:12px;padding-right:8px}.row{width:100%;margin:0;padding:12px 16px}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-right:8px}
+article{display:flex;flex-direction:column;gap:16px;padding-right:8px}article>*{margin:0;flex:none}article>div:empty,article>p:empty,article>small:empty{display:none}
+article>p{display:flex;flex-wrap:wrap;gap:8px 16px}article>p.warn{display:block}a{margin:0}.back{align-self:flex-start}
+.letter textarea{min-height:0}.actions{position:static;gap:16px;padding:16px 8px 8px 0}.menu{gap:8px;margin-top:12px}.ticket{display:flex;flex-direction:column;gap:8px}
+.ticket button,.ticket summary{padding:8px 12px}.ticket details>button{margin:8px 8px 0 0}
+article>.letter{margin:0}
+@media(max-width:700px){.actions>details,.actions summary{width:100%;text-align:center}}
+@media(max-width:700px){body{height:auto}header,#stages,nav,section{padding-left:16px;padding-right:16px}header{gap:12px}h1{width:100%}main{display:block;min-height:0}section,body.open nav{display:none}body.open section{display:block}.back{display:block}.actions>button{flex:1 1 100%}}
+</style>
+<header><h1>Out-Reacher</h1> <button id="refresh">Fetch new leads</button> <button id="pause"></button>
+<div id="status"></div><details><summary>Sources</summary><div id="report"></div></details><div id="queue"></div></header>
+<div id="stages"></div>
+<main><nav><select id="source" class="wide" aria-label="Source"><option value="">All sources</option><option value="yc">YC</option><option value="hn-launch">Launch HN</option><option value="us-sec-form-d">SEC (US)</option><option value="uk-companies-house">UK</option><option value="india-mca">India</option></select><input id="q" class="wide" placeholder="Search company" aria-label="Search company"><div id="list"></div>
+<div class="pager"><button id="prev">← Prev</button><span id="page"></span><button id="next">Next →</button></div></nav><section id="detail">Choose a company to read and approve its message.</section></main>
+<script>
+const $ = (s) => document.querySelector(s);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); if (tag === 'button' && /^(Skip|Remove|Not sent|✕)/.test(n.textContent)) n.classList.add('danger'); return n; };
+const NAMES = { '': 'All active', new: 'New', found: 'Contact found', no_contact: 'No contact', draft: 'Draft ready', approved: 'Queued', manual: 'Ready to paste', sending: 'Sending', waiting: 'Waiting for connection', sent: 'Sent', tested: 'Dry run done', check: 'Needs checking', failed: 'Failed', skipped: 'Skipped' };
+const PER = 25, edits = {}, busy = new Set();
+let leads = [], page = 0, selected = null, last = '', filter = '';
+
+const key = new URLSearchParams(location.search).get('key');
+if (key) { localStorage.orKey = key; history.replaceState(null, '', '/'); }
+const auth = () => ({ 'X-OR': localStorage.orKey || '1' });
+async function get(url) {
+  const r = await fetch(url, { headers: auth() });
+  if (r.status === 401) { const k = prompt('Access key (DASH_KEY)'); if (k) { localStorage.orKey = k; return get(url); } }
+  return r.json();
+}
+// Phones reach this over plain http, where navigator.clipboard is unavailable
+function copyText(text) {
+  if (window.isSecureContext) return navigator.clipboard.writeText(text);
+  const t = el('textarea', { value: text });
+  document.body.append(t); t.select(); document.execCommand('copy'); t.remove();
+}
+const mobile = /Android|iPhone|iPad/i.test(navigator.userAgent);
+async function api(route, body = {}) {
+  const r = await fetch(route, { method: 'POST', headers: auth(), body: JSON.stringify(body) });
+  const j = await r.json();
+  if (j?.error) alert(j.error);
+  return !j?.error;
+}
+async function act(route, id) {
+  busy.add(id); detail();
+  const body = ['/api/find', '/api/now', '/api/save'].includes(route) && !edits[id] ? { id } : { id, ...edits[id] };
+  if (await api(route, body)) { delete edits[id]; if (route === '/api/now') window.dispatchEvent(new Event('or-send')); }
+  busy.delete(id); await load(); detail();
+}
+async function load() {
+  leads = await get('/api/leads');
+  const f = filter, q = $('#q').value.toLowerCase();
+  $('#stages').replaceChildren(...Object.entries(NAMES).map(([v, n]) => {
+    const total = leads.filter((l) => v ? l.status === v : l.status !== 'skipped').length;
+    const b = el('button', { onclick: () => { filter = v; page = 0; load(); } }, el('b', { textContent: total }), n);
+    b.setAttribute('aria-pressed', v === filter);
+    return !v || total || v === filter ? b : '';
+  }));
+  const shown = leads.filter((l) => (f ? l.status === f : l.status !== 'skipped') && l.company.toLowerCase().includes(q) && (!$('#source').value || l.source === $('#source').value)).sort((a, b) => !!b.message - !!a.message || b.score - a.score);
+  const pages = Math.max(1, Math.ceil(shown.length / PER));
+  page = Math.min(page, pages - 1);
+  $('#page').textContent = `${page + 1} of ${pages}`;
+  $('#list').replaceChildren(...shown.slice(page * PER, (page + 1) * PER).map((l) =>
+    el('button', { className: 'row' + (l.id === selected ? ' on' : ''), onclick: () => { document.body.classList.add('open'); selected = l.id; load(); detail(); } },
+      el('b', { textContent: l.company }), el('small', { textContent: `${l.source} · ${NAMES[l.status]} · ${l.platform || 'no channel'}${l.warning ? ' · ⚠' : ''}` }))));
+}
+function detail() {
+  const l = leads.find((x) => x.id === selected);
+  if (!l) return;
+  const v = { ...l, ...edits[l.id] };
+  const field = (key, tag, props = {}) => {
+    const n = el(tag, { ...props, className: 'wide' });
+    n.value = v[key] || '';
+    n.oninput = () => ((edits[l.id] ||= {})[key] = n.value);
+    return n;
+  };
+  const counted = (key, label, rows) => {
+    const box = field(key, 'textarea', { rows }), c = el('small', { textContent: `${box.value.length} characters` });
+    box.addEventListener('input', () => (c.textContent = `${box.value.length} characters`));
+    box.setAttribute('aria-label', label);
+    return el('div', { className: 'letter' }, el('small', { textContent: label }), box, c);
+  };
+  const platform = field('platform', 'select');
+  platform.replaceChildren(...['', 'email', 'linkedin', 'x', 'instagram'].map((o) => el('option', { value: o, textContent: o || 'Choose channel' })));
+  platform.value = v.platform || '';
+  platform.addEventListener('change', detail);
+  const inmail = el('input', { type: 'checkbox', checked: !!v.inmail, onchange: (e) => ((edits[l.id] ||= {}).inmail = e.target.checked) });
+  const link = (url, text) => /^https?:\/\//.test(url || '') ? el('a', { href: url, target: '_blank', rel: 'noopener', textContent: text }) : '';
+  const btn = (text, route) => el('button', { textContent: text, disabled: busy.has(l.id) || l.status === 'sending', onclick: () => act(route, l.id) });
+  const li = v.platform === 'linkedin';
+  const copy = (text) => copyText(text || '');
+  const open = (key) => async () => {
+    const x = { ...l, ...edits[l.id] };
+    const m = x.message.match(/^Subject: (.*)\n\n([\s\S]*)$/);
+    const mail = `mailto:${x.target}?subject=${encodeURIComponent(m?.[1] || '')}&body=${encodeURIComponent(m?.[2] || x.message)}`;
+    const url = x.platform === 'email' ? 'https://mail.google.com/mail/?view=cm&fs=1&' + new URLSearchParams({ to: x.target, su: m?.[1] || '', body: m?.[2] || x.message }) : x.target;
+    copy(key === 'message' && m ? m[2] : x[key]);
+    if (mobile && x.platform === 'email') return void (location.href = mail);
+    if (!/^https:\/\//.test(url)) return alert('Add a profile link first');
+    window.open(url, '_blank', 'noopener');
+  };
+  const plain = (text, onclick) => el('button', { textContent: text, onclick });
+  const done = (kind, sent = true) => async () => { await api('/api/done', { id: l.id, kind, sent }); await load(); detail(); tick(); };
+  const main = (b) => Object.assign(b, { className: 'primary' });
+  // Show only the next step; everything else goes under More
+  function actions() {
+    const openMain = plain(li ? 'Copy and open profile' : 'Copy and open email', open('message'));
+    const find = btn(v.target ? 'Find contacts again' : 'Find contacts', '/api/find');
+    const gen = btn(l.message ? 'Rewrite message' : 'Generate message', '/api/draft');
+    const skip = btn('Skip company', '/api/skip');
+    const sent = [plain(li ? 'I sent the message' : 'I sent it', done('message')), li ? plain('I sent the invite', done('note')) : ''];
+    let shown, more;
+    if (l.status === 'manual') {
+      shown = [main(plain(li && l.kind === 'note' ? 'I sent the invite' : 'I sent it', done(l.kind || 'message'))), plain('Not sent', done('', false))];
+      more = [openMain];
+    } else if (['sent', 'waiting'].includes(l.status)) {
+      shown = [openMain]; more = [...sent, skip];
+    } else if (!v.target) {
+      shown = [main(find)]; more = [btn('Save', '/api/save'), skip];
+    } else if (!v.message) {
+      shown = [main(gen)]; more = [find, btn('Save', '/api/save'), skip];
+    } else {
+      const auto = ['email', 'linkedin'].includes(v.platform);
+      shown = auto ? [main(btn('Approve & queue', '/api/approve')), openMain] : [main(openMain)];
+      more = [auto ? btn('Send now', '/api/now') : '', li ? plain('Copy note and open profile', open('note')) : '', ...sent, gen, find, btn('Save', '/api/save'), skip];
+    }
+    return el('div', { className: 'actions' }, busy.has(l.id) ? 'Working… ' : '', ...shown,
+      el('details', {}, el('summary', { textContent: 'More' }), el('div', { className: 'menu' }, ...more)));
+  }
+  $('#detail').replaceChildren(el('article', {},
+    el('button', { className: 'back', textContent: '← Back to list', onclick: () => document.body.classList.remove('open') }),
+    el('h2', { textContent: l.company }), el('p', { textContent: l.category ? `${l.category}: ${l.summary}` : l.summary }),
+    el('p', {}, link(l.website, 'Website'), link(l.record, 'Registry record'), ...(l.candidates || []).map((c) => link(c.url, c.title)), link(l.ycUrl, 'YC page'), link('https://www.google.com/search?q=' + encodeURIComponent(`${l.company} founder email linkedin`), 'Search Google'),
+      ...l.founders.flatMap((f) => [link(f.linkedin, `${f.name} LinkedIn`), link(f.x, `${f.name} X`)])),
+    el('p', { className: 'warn', textContent: [l.warning, l.error].filter(Boolean).join(' · ') }),
+    el('small', { textContent: [l.emails.join(', '), l.guess && `Unverified guess: ${l.guess}`].filter(Boolean).join(' · ') }),
+    field('name', 'input', { placeholder: 'Person' }), platform, field('target', 'input', { placeholder: 'Email or profile URL' }),
+    counted('message', li ? 'Message (used if connected, or after they accept)' : 'Message', 8),
+    li ? counted('note', 'Connection note (used if not connected, max 200; empty sends no note)', 3) : '',
+    li ? el('label', {}, inmail, ' Use InMail if available (spends a credit unless the profile is open)') : '',
+    actions()));
+}
+const left = (t) => { const n = Math.max(0, Math.round((t - Date.now()) / 1000)); return n ? `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}` : 'Due'; };
+setInterval(() => document.querySelectorAll('time[data-eta]').forEach((t) => t.dataset.eta && (t.textContent = left(+t.dataset.eta))), 1000);
+async function tick() {
+  const s = await get('/api/status');
+  const at = (t) => (t ? new Date(t).toLocaleTimeString() : 'tomorrow (daily limit)');
+  const online = Date.now() - s.lastPoll < 90000;
+  $('#pause').textContent = s.paused ? 'Resume sending' : 'Pause sending';
+  $('#report').textContent = Object.entries(s.report).map(([k, v]) => `${k}: ${v}`).join(' · ') || 'Click Fetch new leads to check each source.';
+  $('#refresh').disabled = s.fetching;
+  $('#refresh').textContent = s.fetching ? 'Fetching…' : 'Fetch new leads';
+  $('#status').textContent = [s.progress, s.lastError, online ? `Extension connected, last check ${at(s.lastPoll)}` : 'Extension not seen yet', s.dryRun ? 'DRY RUN' : '', s.paused ? 'PAUSED' : '',
+    s.sending && `Sending to ${s.sending}`, `${s.queue.length} queued`, s.queue[0] && `next: ${s.queue[0].company} ~${at(s.queue[0].eta)}`, `${s.waiting.length} awaiting connection`,
+    `today: email ${s.used.email}/${s.caps.email}, LinkedIn ${s.used.linkedin}/${s.caps.linkedin}`].filter(Boolean).join(' · ');
+  const small = (text, title, onclick) => el('button', { textContent: text, title, onclick });
+  const move = async (id, dir) => { await api('/api/move', { id, dir }); tick(); };
+  const send = async (id) => { await act('/api/now', id); tick(); };
+  const mine = leads.filter((l) => l.status === 'manual').map((l) => el('div', { className: 'ticket' },
+    el('b', { textContent: l.company }), el('div', { textContent: 'Waiting for you to send. The queue is on hold.' }),
+    small('Show', 'Open this message', () => { selected = l.id; load(); detail(); })));
+  $('#queue').replaceChildren(...mine, ...s.queue.map((x, i) => el('div', { className: 'ticket' },
+      el('b', { textContent: `${i + 1}. ${x.company}` }),
+      el('time', { textContent: x.eta ? left(x.eta) : 'Tomorrow' }),
+      el('small', { textContent: !x.eta ? 'Daily limit reached' : s.paused ? `${x.platform}, paused` : x.platform }),
+      el('div', {}, small('Send now', 'Skip the wait', () => send(x.id))),
+      el('details', {}, el('summary', { textContent: 'Change' }), small('◀', 'Send earlier', () => move(x.id, -1)), small('▶', 'Send later', () => move(x.id, 1)), small('Remove', 'Remove from queue', () => act('/api/save', x.id))))),
+    ...s.waiting.map((w) => el('div', { className: 'ticket' }, el('b', { textContent: w.company }), el('div', { textContent: 'Waiting for them to accept' }),
+      el('small', { textContent: `Next check ${new Date(w.nextCheck).toLocaleTimeString()}` }))));
+  document.querySelectorAll('time').forEach((t, i) => (t.dataset.eta = s.paused ? '' : s.queue[i].eta || ''));
+  const now = JSON.stringify([s.sending, s.queue.length, s.waiting.length, s.manual, s.progress]);
+  if (now !== last) { last = now; await load(); if (!$('#detail').contains(document.activeElement)) detail(); setTimeout(tick, 0); }
+}
+$('#refresh').onclick = async () => { await api('/api/refresh'); tick(); };
+$('#pause').onclick = async () => { await api('/api/pause'); tick(); };
+$('#source').onchange = $('#q').oninput = () => { page = 0; load(); };
+$('#prev').onclick = () => { page = Math.max(0, page - 1); load(); };
+$('#next').onclick = () => { page++; load(); };
+load(); tick(); setInterval(tick, 3000);
+</script>

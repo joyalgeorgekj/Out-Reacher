@@ -4,10 +4,18 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node --env-file-if-exists=.env src/app.mjs",
+    "digest": "node --env-file-if-exists=.env src/app.mjs digest",
+    "test": "node --test tester/app.test.mjs",
+    "test:live": "node --env-file-if-exists=.env tester/live.mjs",
+    "build:firefox": "node build-firefox.mjs",
+    "sign:firefox": "npm run build:firefox && cd dist-firefox && npx web-ext@8 sign --channel=unlisted"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  }
 }

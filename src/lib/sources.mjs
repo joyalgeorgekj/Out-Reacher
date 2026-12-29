@@ -136,6 +136,8 @@ export async function fetchSecFormD(lookbackDays = 7, limit = 20) {
                     ? `https://www.sec.gov/edgar/browse/?CIK=${cik}`
                     : null,
                 source: "us-sec-form-d",
+                filingId: h._id,
+                cik,
                 summary: `Filed SEC Form D on ${s.file_date || startdt} (${s.inc_states?.join(", ") || "US"}).`,
             };
         })
