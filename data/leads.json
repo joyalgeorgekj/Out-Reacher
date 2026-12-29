@@ -20285,9 +20285,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170256",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (FL).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "This is a non-tech retail or brand entity, violating the developer's preference to avoid traditional industries.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20311,9 +20311,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170251",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (CA).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate and mortgage fund, completely outside the developer's tech stack and industry preferences.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20337,9 +20337,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170247",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate holding company rather than a software or web application startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20363,9 +20363,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170244",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "This is an early-stage AI SaaS startup building web applications, matching the developer's tech stack and AI pipeline experience.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20381,7 +20381,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 272
   },
   {
     "id": "ug-exchange-bissonnet-llc",
@@ -20389,9 +20389,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170222",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (TX).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment entity with no software engineering or web development needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20415,9 +20415,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170188",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "This is a health-related venture, but likely operates in traditional healthcare or biotech rather than web SaaS.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20441,9 +20441,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170147",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust (REIT) and does not require JavaScript or web development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20467,9 +20467,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170146",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust, which directly falls under the developer's avoidance criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20493,9 +20493,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170103",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (L3).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 10,
+    "fitReason": "This is an investment fund rather than a tech startup looking for full-stack developers.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20519,9 +20519,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002170022",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (Y7).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "This is a private investment partnership with no relevance to web application engineering.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20545,9 +20545,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169974",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (TX).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an investment vehicle unrelated to software development or early-stage tech.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20571,9 +20571,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169973",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (TX).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate or investment limited partnership with no software engineering roles.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20597,9 +20597,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169972",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (TX).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate limited partnership, completely outside the target software development space.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20623,9 +20623,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169924",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust, violating the developer's preference for tech SaaS companies.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20649,9 +20649,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169908",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (CA).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "Unclear early-stage entity with no clear indication of software development requirements.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20675,9 +20675,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169880",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment entity with no requirement for software development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20701,9 +20701,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169863",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not align with your technical profile.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20727,9 +20727,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169841",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment vehicle with no need for web development services.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20753,9 +20753,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169837",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (TX).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment partnership and falls outside your target criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20779,9 +20779,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169826",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (Y7).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an investment fund with no technical product development needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20805,9 +20805,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169782",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (E9).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a private equity fund and does not match your focus on tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20831,9 +20831,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169781",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a private equity fund and does not match your focus on tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20857,9 +20857,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169720",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (2M).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "While this is a venture capital fund, they do not build software products themselves.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20883,9 +20883,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169718",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an investment fund and does not require software engineering expertise.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20909,9 +20909,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169628",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (L2).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a private equity investment vehicle with no software development needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20935,9 +20935,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169627",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (L2).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a private equity investment vehicle with no software development needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20961,9 +20961,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169626",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (L2).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a private equity investment vehicle with no software development needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -20987,9 +20987,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169617",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not align with your technical profile.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21013,9 +21013,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169527",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an investment partnership and does not require software engineering.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21039,9 +21039,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169487",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and falls outside your target criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21065,9 +21065,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169458",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (IN).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment fund and does not align with your focus on tech startups or software development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21091,9 +21091,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169454",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and falls outside your target criteria for tech-focused SaaS or developer tools.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21117,9 +21117,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169428",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not require software engineering roles.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21143,9 +21143,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169427",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not align with your software development background.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21169,9 +21169,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169369",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and is not a tech startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21195,9 +21195,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169368",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a financial debt fund and does not match your interest in building web applications or developer tools.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21221,9 +21221,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169365",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not require JavaScript or TypeScript development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21247,9 +21247,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169364",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not align with your target criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21273,9 +21273,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169363",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and is not a technology company.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21299,9 +21299,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169333",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (PR).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a financial entity and does not align with your focus on tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21325,9 +21325,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169314",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not require software development services.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21351,9 +21351,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169313",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a financial investment vehicle and does not align with your software engineering profile.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21377,9 +21377,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169312",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not match your target criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21403,9 +21403,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169274",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 5,
+    "fitReason": "While this is an investment vehicle, the name suggests potential ties to venture capital, though it is not a software development role.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21429,9 +21429,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169262",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust and does not align with your focus on tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21455,9 +21455,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169189",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment vehicle, which completely avoids the developer's tech startup criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21481,9 +21481,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169179",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (TX).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a financial investment fund with no relevance to software development or tech startups.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21507,9 +21507,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169176",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is an investment fund filing with no software engineering needs.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21533,9 +21533,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169081",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a real estate investment trust (REIT) and falls outside the target criteria.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21559,9 +21559,9 @@
     "website": "https://www.sec.gov/edgar/browse/?CIK=0002169069",
     "source": "us-sec-form-d",
     "summary": "Filed SEC Form D on 2026-12-17 (DE).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 0,
+    "fitReason": "This is a financial housing tax credit fund, not a tech startup.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21585,9 +21585,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17634909",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in West Midlands, England (SIC: 62012, 62020, 62090, 63110).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Newly incorporated UK tech company with computer programming and web hosting SIC codes, fitting early-stage software work.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21603,7 +21603,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 273
   },
   {
     "id": "agencyside-limited",
@@ -21611,9 +21611,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635476",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012, 74100).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 15,
+    "fitReason": "Classified under design and business software, but carries agency traits that the developer prefers to avoid.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21637,9 +21637,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635463",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Leeds (SIC: 47910, 62012, 62020, 62090).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 80,
+    "fitReason": "Early-stage UK tech venture focused on software development and data web services aligning with JS/TS skills.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21655,7 +21655,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 274
   },
   {
     "id": "family-stories-ltd",
@@ -21663,9 +21663,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635499",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012, 62090).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 75,
+    "fitReason": "Early-stage software and computing enterprise that likely requires web app development expertise.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21681,7 +21681,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 275
   },
   {
     "id": "the-clubhouse-software-limited",
@@ -21689,9 +21689,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635880",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Burgess Hill (SIC: 58290, 62012).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 90,
+    "fitReason": "Software publishing and computer programming business that directly targets early-stage SaaS and web app development.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21707,7 +21707,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 276
   },
   {
     "id": "nbg-consulting-ltd",
@@ -21715,9 +21715,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17635871",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in Pinner (SIC: 62020).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 30,
+    "fitReason": "Primarily focused on IT consulting rather than product-driven software development.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21741,9 +21741,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17636076",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 46380, 47910, 62012, 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 45,
+    "fitReason": "Blends web platforms with nutrition retail, offering a lower direct match for pure software engineering roles.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21767,9 +21767,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17636165",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-14 in London (SIC: 62012, 62020, 62090, 63120).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 85,
+    "fitReason": "Involves web portals and software development, offering a strong potential fit for a full-stack JavaScript engineer.",
+    "status": "needs_contact",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21785,7 +21785,7 @@
       "followupSentAt": null,
       "closedAt": null
     },
-    "githubIssueNumber": null
+    "githubIssueNumber": 277
   },
   {
     "id": "rent-a-hut-ltd",
@@ -21793,9 +21793,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17636450",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in London (SIC: 63120, 79909).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 20,
+    "fitReason": "Primarily a rental and booking marketplace platform, leaning towards real estate/hospitality domains.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -21819,9 +21819,9 @@
     "website": "https://find-and-update.company-information.service.gov.uk/company/17636674",
     "source": "uk-companies-house",
     "summary": "Incorporated 2026-12-15 in Leeds (SIC: 62020, 70229).",
-    "fitScore": null,
-    "fitReason": null,
-    "status": "curated",
+    "fitScore": 40,
+    "fitReason": "Fintech or risk consulting venture which may require technical work, but skews heavily towards advisory services.",
+    "status": "skipped",
     "contact": {
       "founderName": null,
       "platform": null,
@@ -42035,6 +42035,3230 @@
     },
     "dates": {
       "discoveredAt": "2026-12-28T10:55:26.383Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "year-of-hiring-reset-unmannd",
+    "company": "Year Of Hiring Reset, UNMANND",
+    "website": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+    "source": "inc42-rss",
+    "summary": "Year Of Hiring Reset, UNMANND Nets $5 Mn &#038; More — The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI&#8230;",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kleenest",
+    "company": "KleeNest",
+    "website": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
+    "source": "inc42-rss",
+    "summary": "KleeNest Raises $2.4 Mn To Expand Homecare Portfolio — Gurugram-based startup KleeNest, which sells home and fabric care products, has raised $2.4 Mn (about ₹26 Cr) in a seed&#8230;",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sterling-walker-llc",
+    "company": "Sterling Walker LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172241",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (CA).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "c5r-corp",
+    "company": "C5R Corp.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172235",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "substrate-biotechnologies-inc",
+    "company": "Substrate Biotechnologies Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172205",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sv-pharpoint-investco-llc",
+    "company": "SV PharPoint InvestCo, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172199",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kindred-capital-cv-i-lp",
+    "company": "Kindred Capital CV I LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172192",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (X0).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "8vc-renaissance-fund-i-llc",
+    "company": "8VC Renaissance Fund I, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172185",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "imaginate-games-inc",
+    "company": "Imaginate Games Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172175",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rootsy-inc",
+    "company": "Rootsy Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172172",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pc-hwy-20-26-llc",
+    "company": "PC HWY 20-26 LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172171",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (ID).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "nv-fund-1-llc",
+    "company": "NV Fund 1 LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172154",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NV).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "teague-4-joint-venture",
+    "company": "Teague #4 Joint Venture",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172143",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (TX).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "asp-iii-ms-offshore-lp",
+    "company": "ASP III (MS Offshore), LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172141",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (A6).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "asp-iii-ms-onshore-lp",
+    "company": "ASP III (MS Onshore), LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172140",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "s16pv-bestla-lp",
+    "company": "S16PV Bestla, LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172135",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "bga-private-opportunities-fund-llc-trv7-series",
+    "company": "BGA Private Opportunities Fund, LLC - TRV7 Series",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172123",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kmf-investments-partners-ii-lp",
+    "company": "KMF Investments Partners II, LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172100",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (TX).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "roots-diversified-real-estate-fund-llc",
+    "company": "ROOTS DIVERSIFIED REAL ESTATE FUND, LLC,",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172095",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kavera-gp-fund-i-llc",
+    "company": "Kavera GP Fund I, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172081",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sip-sooners-co-invest-a-l-p",
+    "company": "SIP Sooners Co-Invest-A, L.P.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172075",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "atlas-machina-inc",
+    "company": "Atlas Machina Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172070",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "sip-sooners-co-invest-l-p",
+    "company": "SIP Sooners Co-Invest, L.P.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172060",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "blue-earth-systems-inc",
+    "company": "Blue Earth Systems, Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172057",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kwi-watchtower-lp",
+    "company": "KWI Watchtower, LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172056",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "testudo-global-inc",
+    "company": "Testudo Global, Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172055",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "baldwin-estates-investors-168-llc",
+    "company": "Baldwin Estates Investors 168, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172054",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (UT).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "b7-otc-feeder-1-llc",
+    "company": "B7 OTC Feeder 1 LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172051",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "b7-golf-club-llc",
+    "company": "B7 Golf Club LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172050",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "strike-capital-mf-ii-l-p",
+    "company": "Strike Capital MF II L.P.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172047",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "clear-vision-consulting-llc-1",
+    "company": "Clear Vision Consulting LLC 1",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172040",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (GA).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "alt-62-buckingham-strategic-growth-fund-i-lp",
+    "company": "Alt:62 - Buckingham Strategic Growth Fund I, LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172038",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "clear-vision-holding-llc-1",
+    "company": "Clear Vision Holding LLC 1",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172037",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (GA).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "aic-carmel-3-l-p-series-two-b",
+    "company": "AIC Carmel 3, L.P. - Series Two-B",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172028",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "thedex-inc",
+    "company": "Thedex Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172022",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-14-ohio-llc",
+    "company": "PP 14 Ohio LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172009",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-751-cranford-llc",
+    "company": "PP 751 Cranford LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172008",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-8-harbor-green-llc",
+    "company": "PP 8 Harbor Green LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172007",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-2065-prospect-llc",
+    "company": "PP 2065 Prospect LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172006",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-151-ridgedale-llc",
+    "company": "PP 151 Ridgedale LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172005",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-555-mountain-llc",
+    "company": "PP 555 Mountain LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172004",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-2062-valley-llc",
+    "company": "PP 2062 Valley LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172003",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-193-oak-llc",
+    "company": "PP 193 Oak LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172002",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-62-eagle-llc",
+    "company": "PP 62 Eagle LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172001",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pp-5-guerin-llc",
+    "company": "PP 5 Guerin LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002172000",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NJ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "vertical-future-inc",
+    "company": "Vertical Future Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171989",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "gallery-exhibition-fund-lp",
+    "company": "Gallery Exhibition Fund LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171982",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "newvale-capital-holdings-010501-llc",
+    "company": "NewVale Capital Holdings 010501 LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171978",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "usm-procurement-10-llc",
+    "company": "USM Procurement 10 LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171975",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "ih-myrtle-beach-hospitality-llc",
+    "company": "IH Myrtle Beach Hospitality, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171972",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rox-iii-reit-llc",
+    "company": "ROX III REIT LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171971",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "hw-sc-fund-iii-lp",
+    "company": "HW SC Fund III, LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171958",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "series-fund-z-a-series-of-um-pre-ipo-portfolio-fund-ii-llc",
+    "company": "Series Fund Z, a series of UM Pre-IPO Portfolio Fund II LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171951",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "dealegator-inc",
+    "company": "Dealegator, Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171945",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "kkr-repa-iv-master-reit-llc",
+    "company": "KKR REPA IV Master REIT LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171942",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "bedrock-energy-access-fund-i-lp",
+    "company": "Bedrock Energy Access Fund I LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171937",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (WY).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "dad-unit-inc",
+    "company": "DAD UNIT, INC.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171934",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "ayelet-labs-llc",
+    "company": "Ayelet Labs LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171933",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "blackcat-bio-inc",
+    "company": "BlackCat Bio, Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171932",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "hafele-velorian-senior-living-fund-llc",
+    "company": "Hafele Velorian Senior Living Fund, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171915",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (KY).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "lpg-storage-fund-i-lp",
+    "company": "LPG STORAGE FUND I, LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171906",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "av-coinv-1226-a-series-of-cgf2026-llc",
+    "company": "AV COINV 1226 a Series of CGF2026 LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171887",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "brydge-club-ii-a-series-of-cgf2021-llc",
+    "company": "Brydge Club II a Series of CGF2021 LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171872",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "orecap-invest-corp",
+    "company": "Orecap Invest Corp.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171860",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (A6).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "photon-investors-i-llc",
+    "company": "PHOTON INVESTORS I, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171857",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (IA).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "hafele-citation-senior-living-fund-llc",
+    "company": "Hafele Citation Senior Living Fund, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171852",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (KY).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "afc-1226-v2-a-series-of-cgf2026-llc",
+    "company": "AFC 1226.v2 a Series of CGF2026 LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171851",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "pi-1120-fund-i-a-series-of-preconsensus-capital-lp",
+    "company": "PI-1120 Fund I, a series of Preconsensus Capital, LP",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171822",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "coinizo-ai-commodity-digital-markets-inc",
+    "company": "Coinizo AI Commodity & Digital Markets Inc",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171819",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (CO).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "graham-airport-partners-llc",
+    "company": "Graham Airport Partners, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171767",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (AL).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "traction-mesa-hotel-investors-llc",
+    "company": "Traction Mesa Hotel Investors, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171748",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (AZ).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "chomp-gums-llc",
+    "company": "Chomp Gums LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171746",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (NC).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "annie-annie-inc",
+    "company": "Annie & Annie, Inc.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171734",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "qhp-cph-side-car-l-p",
+    "company": "QHP CPH Side-Car, L.P.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171707",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "hl2027-llc",
+    "company": "HL2027, LLC",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171699",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (UT).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "crystron-technologies-inc",
+    "company": "CRYSTRON TECHNOLOGIES INC.",
+    "website": "https://www.sec.gov/edgar/browse/?CIK=0002171697",
+    "source": "us-sec-form-d",
+    "summary": "Filed SEC Form D on 2026-12-28 (DE).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "beaumoray-limited",
+    "company": "BEAUMORAY LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649685",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 63120, 96090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "r-bhayani-co-limited",
+    "company": "R BHAYANI & CO LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649688",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 61900, 62020, 62090, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "model46-limited",
+    "company": "MODEL46 LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649766",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Wallingford (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "consola-ai-ltd",
+    "company": "CONSOLA AI LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649785",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 62090, 63110, 72190).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "woodat-games-ltd",
+    "company": "WOODAT GAMES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650123",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 58210, 58290, 62011, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "needlstack-ltd",
+    "company": "NEEDLSTACK LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650105",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Esher (SIC: 58290, 62012, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "palecipher-ltd",
+    "company": "PALECIPHER LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650175",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Northampton (SIC: 47910, 62020, 62090, 71129).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "northlark-labs-ltd",
+    "company": "NORTHLARK LABS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650254",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Hounslow (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "reckonant-ltd",
+    "company": "RECKONANT LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650342",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 82990).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "repuible-limited",
+    "company": "REPUIBLE LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650554",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "simorix-ltd",
+    "company": "SIMORIX LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650655",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 62020, 63110, 71122).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "samt-systems-ltd",
+    "company": "SAMT SYSTEMS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648643",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Ipswich (SIC: 62011, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "one-orbita-ltd",
+    "company": "ONE ORBITA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648640",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Mildenhall (SIC: 46190, 62012, 70229).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "my-digital-mind-limited",
+    "company": "MY DIGITAL MIND LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648638",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Hayes (SIC: 62020, 62090, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "veltrovi-ltd",
+    "company": "VELTROVI LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648764",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "harley-intelligence-ltd",
+    "company": "HARLEY INTELLIGENCE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648775",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 86210, 86900).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "alekhine-ltd",
+    "company": "ALEKHINE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648829",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Ilford (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "we-journal-ltd",
+    "company": "WE JOURNAL LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/SC912593",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Edinburgh (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "novatunnel-limited",
+    "company": "NOVATUNNEL LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648944",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Manchester (SIC: 58290, 62012, 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "themasteralliance-limited",
+    "company": "THEMASTERALLIANCE LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648952",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 47910, 58290, 62012, 64209).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "progma-ltd",
+    "company": "PROGMA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648946",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "saga-studios-limited",
+    "company": "SAGA STUDIOS LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649007",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Beckenham (SIC: 59112, 59132, 62020, 73110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "assay-policy-ltd",
+    "company": "ASSAY POLICY LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649000",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62020, 70229, 72200, 85590).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "ricalexm-ltd",
+    "company": "RICALEXM LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649114",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 58290, 62012, 62020, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "4kay-technologies-ltd",
+    "company": "4KAY TECHNOLOGIES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649243",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Oldham (SIC: 62012, 62020, 62090).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "bars-interactive-ltd",
+    "company": "BARS INTERACTIVE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649261",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "matlunika-consulting-services-ltd",
+    "company": "MATLUNIKA CONSULTING SERVICES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649247",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Walsall (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "razormist-consulting-ltd",
+    "company": "RAZORMIST CONSULTING LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649521",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Ashford (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "roletriarch-ltd",
+    "company": "ROLETRIARCH LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649525",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 58290, 62012, 63990).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "warm-machines-ltd",
+    "company": "WARM MACHINES LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649848",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "loving-the-gift-ltd",
+    "company": "LOVING THE GIFT LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649857",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Grays (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "stockpulse-os-limited",
+    "company": "STOCKPULSE OS LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649883",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "a-click-above-ltd",
+    "company": "A CLICK ABOVE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649878",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Chesterfield (SIC: 62012, 73110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "shoreless-ltd",
+    "company": "SHORELESS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17649960",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 58290, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "agrist-limited",
+    "company": "AGRIST LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650065",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Rochford (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "plgc-consulting-limited",
+    "company": "PLGC CONSULTING LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650082",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Rugby (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "renovance-group-ltd",
+    "company": "RENOVANCE GROUP LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650085",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62012, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "read-what-you-need-limited",
+    "company": "READ WHAT YOU NEED LIMITED",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650292",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Peterborough (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "swanston-solutions-ltd",
+    "company": "SWANSTON SOLUTIONS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650522",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Reading (SIC: 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "wildbyte-studios-ltd",
+    "company": "WILDBYTE STUDIOS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650594",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in London (SIC: 62011, 62020).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "cotis-studios-ltd",
+    "company": "COTIS STUDIOS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650680",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Sutton (SIC: 58210, 59112, 62011, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "magnate-analytics-ltd",
+    "company": "MAGNATE ANALYTICS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/SC912695",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-23 in Paisley (SIC: 62012, 62020, 63110, 85590).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "islamic-media-ltd",
+    "company": "ISLAMIC MEDIA LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650733",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-23 in Bury St. Edmunds (SIC: 63120, 85590, 94910).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "rentfleet-ltd",
+    "company": "RENTFLEET LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17650738",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-23 in St. Helens (SIC: 62012, 62020, 63110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "leadspeed-ltd",
+    "company": "LEADSPEED LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17651216",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-23 in Leicester (SIC: 62020, 71129, 73110).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "zouffle-ltd",
+    "company": "ZOUFFLE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17651193",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-23 in Bury St. Edmunds (SIC: 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "lowpoly-studios-ltd",
+    "company": "LOWPOLY STUDIOS LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648754",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Poole (SIC: 58210, 58290, 62011, 62012).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
+      "initiatedAt": null,
+      "followupSentAt": null,
+      "closedAt": null
+    },
+    "githubIssueNumber": null
+  },
+  {
+    "id": "digi-dose-ltd",
+    "company": "DIGI-DOSE LTD",
+    "website": "https://find-and-update.company-information.service.gov.uk/company/17648742",
+    "source": "uk-companies-house",
+    "summary": "Incorporated 2026-12-22 in Chelmsford (SIC: 58290, 62012, 62090, 63120).",
+    "fitScore": null,
+    "fitReason": null,
+    "status": "curated",
+    "contact": {
+      "founderName": null,
+      "platform": null,
+      "target": null
+    },
+    "messages": {
+      "initialDraft": null,
+      "followupDraft": null
+    },
+    "dates": {
+      "discoveredAt": "2026-12-29T10:30:06.576Z",
       "initiatedAt": null,
       "followupSentAt": null,
       "closedAt": null
